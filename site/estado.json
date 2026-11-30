@@ -1,12 +1,12 @@
 {
- "generado": "2026-11-30T11:02:27-05:00",
+ "generado": "2026-11-30T11:58:56-05:00",
  "hoy": "2026-11-30",
  "inicio_prospectivo": "2026-10-17",
  "dias_prospectivos": 43,
  "premios_prospectivos": 3894,
  "migrado_ahora": false,
  "datos": {
-  "generado": "2026-11-30T11:02:42-05:00",
+  "generado": "2026-11-30T11:58:56-05:00",
   "mayores": 1472,
   "mayores_prospectivos": 86,
   "sorteos_con_secos": 194,
@@ -272,32 +272,21 @@
  },
  "conflictos": [],
  "ingesta": {
-  "archivos": [
-   {
-    "archivo": "secos_2026-11-21_a_28.csv",
-    "filas_leidas": 226,
-    "validas": 226,
-    "rechazadas": 0
-   }
-  ],
+  "archivos": [],
   "rechazos": [],
   "avisos": [],
-  "filas_agregadas": 221,
+  "filas_agregadas": 0,
   "cuantias_completadas": 0
  },
  "descarga": {
-  "intentos": 6,
-  "sorteos_nuevos": 3,
-  "errores": [
-   "Risaralda 2026-11-27: LoteríaYa publicó el premio mayor pero no la lista de secos (puede agregarla a mano)",
-   "Boyacá 2026-11-28: LoteríaYa publicó el premio mayor pero no la lista de secos (puede agregarla a mano)",
-   "Cauca 2026-11-28: LoteríaYa publicó el premio mayor pero no la lista de secos (puede agregarla a mano)"
-  ],
+  "intentos": 0,
+  "sorteos_nuevos": 0,
+  "errores": [],
   "estado": "ok",
   "reporte": {
    "filas_agregadas": 0,
    "cuantias_completadas": 0,
-   "sin_cambio": 3,
+   "sin_cambio": 0,
    "conflictos": [],
    "avisos": []
   }
@@ -324,9 +313,9 @@
   "estrategia": "combinador",
   "descripcion": "Combinador global: número completo de los secos, promedio de los combinadores de cada lotería",
   "premios_evaluados": 8654,
-  "log10E_total": -0.38796139389392964,
+  "log10E_total": -0.3879613938939296,
   "premios_prospectivos": 3808,
-  "log10E_prosp": -0.16446911452151428,
+  "log10E_prosp": -0.16446911452151416,
   "max_log10E_prosp": 0.2205573650456728,
   "ventaja_pct_total": -0.010322024698317112,
   "ventaja_pct_prosp": -0.009944466937750196,
@@ -435,7 +424,7 @@
    "estrategia": "fria",
    "descripcion": "Cuántas cifras pares de los secos (Risaralda): lo que menos ha salido últimamente 'está por salir'",
    "premios_evaluados": 478,
-   "log10E_total": 0.36969089007505773,
+   "log10E_total": 0.3696908900750593,
    "premios_prospectivos": 192,
    "log10E_prosp": 1.0010982436102862,
    "max_log10E_prosp": 1.5450630208447909,
@@ -453,10 +442,10 @@
    "estrategia": "caliente",
    "descripcion": "Suma de las cifras de los secos (Cauca): lo que más ha salido en todo el historial seguirá saliendo más",
    "premios_evaluados": 538,
-   "log10E_total": 0.9716246858145273,
+   "log10E_total": 0.9716246858145331,
    "premios_prospectivos": 251,
-   "log10E_prosp": 0.9951951418690917,
-   "max_log10E_prosp": 0.9951951418690917,
+   "log10E_prosp": 0.9951951418690953,
+   "max_log10E_prosp": 0.9951951418690953,
    "ventaja_pct_total": 0.4167112863110889,
    "ventaja_pct_prosp": 0.9171369339050495,
    "validado_eBH": false,
@@ -489,10 +478,10 @@
    "estrategia": "reciente",
    "descripcion": "Suma de las cifras de los secos (Meta): lo que más ha salido en las últimas semanas seguirá saliendo más",
    "premios_evaluados": 628,
-   "log10E_total": 1.430879463591387,
+   "log10E_total": 1.4308794635913888,
    "premios_prospectivos": 252,
-   "log10E_prosp": 0.9345038088900295,
-   "max_log10E_prosp": 0.9345038088900295,
+   "log10E_prosp": 0.9345038088900305,
+   "max_log10E_prosp": 0.9345038088900305,
    "ventaja_pct_total": 0.5260158479261534,
    "ventaja_pct_prosp": 0.8575347288622748,
    "validado_eBH": false,
@@ -525,10 +514,10 @@
    "estrategia": "caliente",
    "descripcion": "Suma de las cifras de los secos (Meta): lo que más ha salido en todo el historial seguirá saliendo más",
    "premios_evaluados": 628,
-   "log10E_total": 1.1876514086901289,
+   "log10E_total": 1.1876514086901344,
    "premios_prospectivos": 252,
-   "log10E_prosp": 0.8849485642790099,
-   "max_log10E_prosp": 0.8849485642790099,
+   "log10E_prosp": 0.884948564279013,
+   "max_log10E_prosp": 0.884948564279013,
    "ventaja_pct_total": 0.4364062469013108,
    "ventaja_pct_prosp": 0.8118769478899113,
    "validado_eBH": false,
@@ -617,10 +606,10 @@
    "premios_evaluados": 1472,
    "log10E_total": -65.5404005000086,
    "premios_prospectivos": 86,
-   "log10E_prosp": 0.7879856825031086,
-   "max_log10E_prosp": 0.8174410773646148,
+   "log10E_prosp": 0.7879856825031093,
+   "max_log10E_prosp": 0.8174410773646156,
    "ventaja_pct_total": -9.744168539813803,
-   "ventaja_pct_prosp": 2.1321852304177824,
+   "ventaja_pct_prosp": 2.1321852304178046,
    "validado_eBH": false,
    "estado": "sin evidencia"
   },
@@ -705,10 +694,10 @@
    "estrategia": "combinador",
    "descripcion": "Combinador: suma de las cifras de los secos de Meta, mezclando todas las reglas según cómo les ha ido en esa lotería (el azar pesa la mitad al comienzo)",
    "premios_evaluados": 628,
-   "log10E_total": 0.6180516438877733,
+   "log10E_total": 0.6180516438877763,
    "premios_prospectivos": 252,
-   "log10E_prosp": 0.6320578117440699,
-   "max_log10E_prosp": 0.6320578117440699,
+   "log10E_prosp": 0.6320578117440722,
+   "max_log10E_prosp": 0.6320578117440722,
    "ventaja_pct_total": 0.2268678645270361,
    "ventaja_pct_prosp": 0.5791974453631887,
    "validado_eBH": false,
@@ -813,7 +802,7 @@
    "estrategia": "caliente",
    "descripcion": "Cuántas cifras pares de los secos (Manizales): lo que más ha salido en todo el historial seguirá saliendo más",
    "premios_evaluados": 764,
-   "log10E_total": -0.13170638509798893,
+   "log10E_total": -0.13170638509798913,
    "premios_prospectivos": 306,
    "log10E_prosp": 0.5672780979814529,
    "max_log10E_prosp": 0.5672780979814529,
@@ -849,11 +838,11 @@
    "estrategia": "fria",
    "descripcion": "Suma de las cifras de los premios mayores (Cauca): lo que menos ha salido últimamente 'está por salir'",
    "premios_evaluados": 107,
-   "log10E_total": -1.3096736696641258,
+   "log10E_total": -1.3096736696641227,
    "premios_prospectivos": 7,
-   "log10E_prosp": 0.5388422352749782,
-   "max_log10E_prosp": 0.5388422352749782,
-   "ventaja_pct_total": -2.7790055258838597,
+   "log10E_prosp": 0.5388422352749783,
+   "max_log10E_prosp": 0.5388422352749783,
+   "ventaja_pct_total": -2.7790055258838486,
    "ventaja_pct_prosp": 19.39261437686819,
    "validado_eBH": false,
    "estado": "sin evidencia"
@@ -905,9 +894,9 @@
    "estrategia": "fria",
    "descripcion": "Suma de las cifras de los secos (todas las loterías): lo que menos ha salido últimamente 'está por salir'",
    "premios_evaluados": 8654,
-   "log10E_total": -217.81711720285847,
+   "log10E_total": -217.8171172028584,
    "premios_prospectivos": 3808,
-   "log10E_prosp": -125.44936411001174,
+   "log10E_prosp": -125.44936411001177,
    "max_log10E_prosp": 0.0,
    "ventaja_pct_total": -5.630757395498975,
    "ventaja_pct_prosp": -7.3049881150161315,
@@ -925,7 +914,7 @@
    "premios_evaluados": 8654,
    "log10E_total": -160.37180818265855,
    "premios_prospectivos": 3808,
-   "log10E_prosp": -62.46696484345748,
+   "log10E_prosp": -62.4669648434575,
    "max_log10E_prosp": 0.0,
    "ventaja_pct_total": -4.17728406272988,
    "ventaja_pct_prosp": -3.706746626034063,
@@ -941,7 +930,7 @@
    "estrategia": "fria",
    "descripcion": "2.ª cifra de los secos (todas las loterías): lo que menos ha salido últimamente 'está por salir'",
    "premios_evaluados": 8654,
-   "log10E_total": -142.72650597217947,
+   "log10E_total": -142.7265059721795,
    "premios_prospectivos": 3808,
    "log10E_prosp": -65.41562755154342,
    "max_log10E_prosp": 0.0,
@@ -961,7 +950,7 @@
    "premios_evaluados": 8654,
    "log10E_total": -125.36565106706172,
    "premios_prospectivos": 3808,
-   "log10E_prosp": -35.726629791876995,
+   "log10E_prosp": -35.726629791877,
    "max_log10E_prosp": 0.8273147784535811,
    "ventaja_pct_total": -3.2806074895090243,
    "ventaja_pct_prosp": -2.13711674436623,
@@ -1668,13 +1657,13 @@
     "calientes": [
      "2739",
      "8739",
-     "2439",
      "2839",
+     "2439",
      "2738",
      "4739",
      "2736",
-     "8439",
      "8839",
+     "8439",
      "0739"
     ],
     "recientes": [
@@ -1694,12 +1683,12 @@
      "3192",
      "3182",
      "3181",
-     "3151",
-     "3152",
      "1191",
-     "2192",
+     "1192",
+     "3152",
+     "3151",
      "2191",
-     "1192"
+     "2192"
     ],
     "mayor_anterior": [
      "5486",
@@ -2094,36 +2083,36 @@
      "9201",
      "8204",
      "9104",
-     "9202",
      "9208",
+     "9202",
      "9234",
-     "9101",
      "8201",
+     "9101",
      "9200"
     ],
     "recientes": [
      "6562",
      "6502",
      "6522",
-     "6561",
      "8562",
+     "6561",
      "4562",
      "6552",
-     "4502",
      "6501",
-     "8502"
+     "8502",
+     "4502"
     ],
     "frios": [
-     "1315",
      "1345",
      "7345",
+     "1315",
      "7315",
-     "7845",
      "7915",
-     "1845",
-     "7945",
+     "7815",
      "1945",
-     "1915"
+     "7945",
+     "7845",
+     "1845"
     ],
     "mayor_anterior": [
      "1625",
@@ -2516,21 +2505,21 @@
     "calientes": [
      "1573",
      "1973",
-     "1963",
      "1563",
+     "1963",
      "1273",
      "1263",
-     "1975",
      "1575",
+     "1975",
      "1073",
      "1565"
     ],
     "recientes": [
      "8579",
      "8575",
-     "8279",
      "8573",
      "8576",
+     "8279",
      "8599",
      "8275",
      "8879",
@@ -2539,13 +2528,13 @@
     ],
     "frios": [
      "0438",
-     "0430",
-     "2438",
      "0434",
-     "2430",
+     "2438",
      "2434",
+     "0430",
+     "2430",
+     "2334",
      "0330",
-     "0334",
      "2330",
      "2338"
     ],
@@ -2943,8 +2932,8 @@
      "7578",
      "7448",
      "7648",
-     "6548",
      "5548",
+     "6548",
      "7048",
      "7508",
      "7978"
@@ -2962,16 +2951,16 @@
      "7508"
     ],
     "frios": [
-     "8661",
      "8667",
+     "8661",
+     "8627",
      "8621",
      "8660",
-     "8627",
      "2667",
      "2661",
      "8620",
-     "8666",
-     "4661"
+     "2627",
+     "2621"
     ],
     "mayor_anterior": [
      "2227",
@@ -3377,19 +3366,19 @@
      "4617",
      "4657",
      "4567",
-     "5647"
+     "9647"
     ],
     "frios": [
      "2200",
      "6200",
      "1200",
-     "0200",
-     "2270",
      "2280",
-     "2208",
-     "2203",
+     "2230",
      "2205",
-     "2230"
+     "2208",
+     "2270",
+     "0200",
+     "2203"
     ],
     "mayor_anterior": [
      "0388",
@@ -3781,39 +3770,39 @@
     ],
     "calientes": [
      "2333",
-     "5333",
      "9333",
+     "5333",
      "2331",
      "2313",
      "2336",
      "7333",
-     "5331",
      "9331",
+     "5331",
      "2433"
     ],
     "recientes": [
-     "9376",
      "9336",
+     "9376",
      "9346",
-     "9476",
-     "9136",
-     "9176",
      "9436",
+     "9136",
      "9036",
      "9076",
-     "6376"
+     "9176",
+     "9476",
+     "6336"
     ],
     "frios": [
-     "1824",
      "1524",
-     "1827",
-     "8524",
+     "1824",
      "1224",
      "1522",
-     "1527",
      "1822",
+     "8824",
      "3824",
-     "8824"
+     "1827",
+     "8524",
+     "1527"
     ],
     "mayor_anterior": [
      "4515",
@@ -4204,15 +4193,15 @@
      "6578"
     ],
     "calientes": [
-     "4676",
      "4677",
+     "4676",
      "4672",
      "4617",
      "4616",
      "4612",
      "4670",
-     "4697",
      "4696",
+     "4697",
      "4679"
     ],
     "recientes": [
@@ -4221,23 +4210,23 @@
      "4549",
      "7545",
      "4547",
-     "4575",
-     "4525",
      "4595",
+     "4525",
      "4565",
+     "4575",
      "4515"
     ],
     "frios": [
-     "0353",
      "0354",
+     "0353",
      "0334",
      "0333",
-     "0383",
      "0384",
+     "0383",
      "1354",
      "1353",
-     "0304",
-     "0303"
+     "1383",
+     "1384"
     ],
     "mayor_anterior": [
      "1335",
@@ -4632,36 +4621,36 @@
      "2354",
      "5351",
      "5354",
-     "2751",
+     "2251",
      "2851",
      "1351",
-     "2251",
-     "2854",
-     "2754"
+     "2751",
+     "2754",
+     "1354"
     ],
     "recientes": [
      "1054",
      "1051",
      "1554",
      "1551",
-     "2054",
      "1064",
+     "2054",
      "1154",
      "1454",
-     "2051",
-     "1061"
+     "1061",
+     "2051"
     ],
     "frios": [
      "3303",
-     "3393",
      "3306",
+     "3393",
      "3903",
-     "3313",
      "3396",
      "3333",
+     "3313",
      "0303",
-     "3906",
-     "3323"
+     "3993",
+     "3906"
     ],
     "mayor_anterior": [
      "9925",
@@ -5055,8 +5044,8 @@
      "3285",
      "3283",
      "3282",
-     "3295",
      "3293",
+     "3295",
      "3292",
      "3289",
      "3299",
@@ -5068,23 +5057,23 @@
      "3295",
      "3185",
      "3195",
+     "3255",
      "3785",
      "3385",
-     "3255",
-     "3265",
      "3235",
-     "3395"
+     "3265",
+     "3795"
     ],
     "frios": [
-     "0414",
      "7414",
+     "0414",
      "6414",
+     "7474",
      "0418",
-     "7404",
+     "7418",
+     "6474",
      "0474",
      "0444",
-     "7418",
-     "6404",
      "6444"
     ],
     "mayor_anterior": [
@@ -5480,36 +5469,36 @@
      "8242",
      "8992",
      "8252",
-     "8392",
      "8892",
+     "8392",
      "8942",
      "8592",
      "8192",
      "8298"
     ],
     "recientes": [
-     "8960",
      "8963",
-     "8980",
+     "8960",
      "8983",
+     "8980",
      "8968",
-     "8970",
      "8973",
+     "8970",
      "8988",
      "8962",
-     "8993"
+     "8990"
     ],
     "frios": [
-     "7656",
      "7626",
      "7616",
-     "7016",
+     "7656",
      "7026",
      "7606",
-     "7636",
+     "7016",
      "7056",
-     "7156",
-     "7036"
+     "7636",
+     "7036",
+     "7006"
     ],
     "mayor_anterior": [
      "4898",
@@ -5904,36 +5893,36 @@
      "4587",
      "4545",
      "4047",
-     "4247",
      "4347",
+     "4247",
      "4585",
      "4087",
-     "4447",
-     "4847"
+     "4847",
+     "4447"
     ],
     "recientes": [
      "7082",
      "3082",
      "7882",
      "7482",
-     "3482",
-     "1082",
-     "3882",
      "4082",
+     "1082",
      "2082",
+     "3482",
+     "3882",
      "7582"
     ],
     "frios": [
      "5909",
-     "5309",
      "5901",
-     "5301",
-     "5101",
      "5109",
+     "5301",
+     "5309",
+     "5101",
+     "5209",
      "5201",
-     "5701",
      "5709",
-     "5209"
+     "5701"
     ],
     "mayor_anterior": [
      "0803",
@@ -6325,12 +6314,12 @@
     ],
     "calientes": [
      "4386",
-     "4306",
      "4396",
+     "4306",
      "0386",
      "4346",
-     "0306",
      "0396",
+     "0306",
      "4486",
      "0346",
      "4406"
@@ -6338,20 +6327,20 @@
     "recientes": [
      "5901",
      "5906",
-     "1901",
-     "4901",
      "3901",
+     "4901",
+     "1901",
      "5909",
-     "3906",
      "1906",
+     "3906",
      "4906",
-     "5904"
+     "5902"
     ],
     "frios": [
      "9230",
      "9250",
-     "9237",
      "9238",
+     "9237",
      "6230",
      "9240",
      "9233",
@@ -6756,32 +6745,32 @@
      "5896",
      "0896",
      "4806",
-     "0836",
-     "5836"
+     "5836",
+     "0836"
     ],
     "recientes": [
      "6496",
      "6491",
-     "6296",
      "0496",
+     "6296",
      "6497",
-     "0491",
      "6406",
-     "6446",
      "6291",
-     "6996"
+     "0491",
+     "6446",
+     "6596"
     ],
     "frios": [
-     "2172",
      "7172",
-     "2372",
+     "2172",
      "7372",
+     "2372",
      "2173",
      "7173",
      "7122",
+     "7152",
      "2152",
-     "2122",
-     "7152"
+     "2122"
     ],
     "mayor_anterior": [
      "6299",
@@ -7172,40 +7161,40 @@
      "4642"
     ],
     "calientes": [
-     "7952",
      "7953",
-     "1952",
+     "7952",
      "1953",
-     "6953",
+     "1952",
      "6952",
-     "1972",
-     "1973",
+     "6953",
+     "7973",
      "7972",
-     "7973"
+     "1972",
+     "1973"
     ],
     "recientes": [
-     "1653",
      "1693",
-     "6653",
-     "9653",
+     "1653",
      "9693",
      "6693",
+     "9653",
+     "6653",
      "1643",
      "1753",
-     "1093",
+     "1793",
      "1053"
     ],
     "frios": [
-     "4308",
-     "4309",
+     "4209",
      "4269",
-     "4268",
+     "4309",
+     "4308",
      "4368",
      "4369",
-     "4209",
+     "4268",
      "4208",
-     "8369",
-     "8368"
+     "5208",
+     "0269"
     ],
     "mayor_anterior": [
      "1238",
@@ -7598,13 +7587,13 @@
     "calientes": [
      "2739",
      "8739",
-     "2439",
      "2839",
+     "2439",
      "2738",
      "4739",
      "2736",
-     "8439",
      "8839",
+     "8439",
      "0739"
     ],
     "recientes": [
@@ -7613,23 +7602,23 @@
      "9839",
      "7839",
      "4939",
-     "4869",
      "4889",
+     "4869",
      "6839",
      "0839",
      "4838"
     ],
     "frios": [
      "1545",
-     "1593",
+     "1543",
      "1143",
-     "1595",
      "1145",
-     "1594",
      "1144",
+     "1595",
      "1544",
-     "1193",
-     "1194"
+     "1593",
+     "1195",
+     "1594"
     ],
     "mayor_anterior": [
      "5486",
@@ -8024,36 +8013,36 @@
      "9201",
      "8204",
      "9104",
-     "9202",
      "9208",
+     "9202",
      "9234",
-     "9101",
      "8201",
+     "9101",
      "9200"
     ],
     "recientes": [
      "8500",
      "8100",
-     "8580",
      "8550",
+     "8580",
      "6500",
      "8150",
      "8180",
+     "8590",
      "8530",
-     "8560",
-     "8590"
+     "8560"
     ],
     "frios": [
      "5017",
-     "3077",
-     "2017",
-     "2077",
-     "5077",
-     "3017",
-     "1017",
      "1077",
+     "5077",
+     "1017",
+     "7017",
+     "7077",
+     "3017",
+     "9017",
      "9077",
-     "9017"
+     "3077"
     ],
     "mayor_anterior": [
      "1625",
@@ -10789,9 +10778,9 @@
    "descripcion": "En cada posición, las cifras que más han salido en esta lotería en todo el historial.",
    "historial": {
     "premios": 4846,
-    "aciertos": 3,
+    "aciertos": 0,
     "esperado": 4.846000000000001,
-    "numeros": "9993 2325 7088"
+    "numeros": ""
    },
    "nuevos": {
     "premios": 3808,
@@ -10812,15 +10801,15 @@
    "descripcion": "En cada posición, las cifras que más han salido en esta lotería en las últimas 4 semanas.",
    "historial": {
     "premios": 4846,
-    "aciertos": 4,
+    "aciertos": 2,
     "esperado": 4.846000000000001,
-    "numeros": "9993 2325 1317 2842"
+    "numeros": "1317 2842"
    },
    "nuevos": {
     "premios": 3808,
-    "aciertos": 4,
+    "aciertos": 3,
     "esperado": 3.808,
-    "numeros": "4400 9331 1954 4569"
+    "numeros": "4400 9331 4569"
    },
    "registrado": {
     "premios": 3641,
@@ -10835,9 +10824,9 @@
    "descripcion": "En cada posición, las cifras que menos han salido últimamente («están por salir»).",
    "historial": {
     "premios": 4846,
-    "aciertos": 5,
+    "aciertos": 3,
     "esperado": 4.846000000000001,
-    "numeros": "9993 6395 9942 4613 2453"
+    "numeros": "9942 4613 2453"
    },
    "nuevos": {
     "premios": 3808,

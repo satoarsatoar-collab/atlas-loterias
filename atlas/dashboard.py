@@ -190,7 +190,7 @@ def seccion_numeros(S: dict) -> str:
                f'terminaciones: <span class="mono">{" ".join(t["t2"] for t in p["terminaciones"][:3])}</span>.<br>'
                f'<span class="tenue">Con unos {n_es(n)} secos por sorteo, cualquier lista de 10 números tiene un {n_es(prob, 1)} % de '
                f'que al menos uno salga (con cualquier serie).</span></p>')
-        bloques.append(f'<div class="sorteo" data-id="{e(pid)}"{"" if i == 0 else " hidden"}>{cab}'
+        bloques.append(f'<div class="sorteo" data-id="{e(pid)}"{"" if i == 0 else " hidden"}>{_billete_html(p)}{cab}'
                        f'<div class="metodos">{"".join(tarjetas)}</div></div>')
     filas = []
     for m in S.get("metodos", []):
@@ -262,7 +262,8 @@ y al combinador de cada lotería, y se califican igual que los números.</p></se
 def _hits_por_sorteo(S: dict) -> dict:
     out = {}
     for d in (S.get("aciertos_registrados") or {}).get("lista", []):
-        out.setdefault((d["slug"], d["fecha"]), []).append(d)
+        if not d.get("solo_control"):
+            out.setdefault((d["slug"], d["fecha"]), []).append(d)
     return out
 
 
@@ -275,7 +276,8 @@ def _txt_hit(d) -> str:
 
 def seccion_aciertos(S: dict) -> str:
     A = S.get("aciertos_registrados") or {}
-    lista = A.get("lista", [])
+    control = [d for d in A.get("lista", []) if d.get("solo_control")]
+    lista = [d for d in A.get("lista", []) if not d.get("solo_control")]
     t = A.get("total", {})
     if not A.get("por_metodo"):
         return ('<section id="aciertos"><h2>Aciertos de ATLAS</h2><p class="vacio">Todavía no hay sorteos jugados con '
@@ -321,12 +323,106 @@ def seccion_aciertos(S: dict) -> str:
             f'salió como premio de esa lotería. Para cobrar un seco hay que acertar también la serie.</p>'
             f'<div class="kpis kpis-in">{kp}</div><p class="aviso">{e(lect)}</p>'
             f'<h3>Números acertados</h3>{tabla_h}'
-            f'<h3>Por lotería</h3><div class="metodos">{"".join(tarjetas)}</div>'
+            + (f'<p class="tenue">La lista al azar (control) también acertó {len(control)}: '
+               + ", ".join(f'{e(d["loteria"])} {e(d["numero"])}-{e(d["serie"])}' for d in control)
+               + '. No cuentan como aciertos de ATLAS.</p>' if control else '')
+            + seccion_billetes(S)
+            + f'<h3>Por lotería</h3><div class="metodos">{"".join(tarjetas)}</div>'
             f'<h3>Por método</h3><p class="nota">«¿Suerte?» es la probabilidad de tener esos aciertos o más si el método '
             f'no supiera nada. Por debajo de 1 % empezaría a ser interesante; los métodos «al azar» son la vara de '
             f'comparación.</p>'
             + tabla(['Método', 'Sorteos', 'Premios', 'Aciertos', 'Esperados por azar', '¿Suerte?'], filas_m)
             + '</section>')
+
+
+def _billete_html(p: dict) -> str:
+    b = p.get("billete")
+    if not b:
+        return ""
+    S = b.get("series_en_juego") or 1000
+    return (f'<div class="billete"><div class="billete-t">Billete ATLAS</div>'
+            f'<div class="billete-n"><span class="mono">{e(b["numero"])}</span><span class="billete-s">serie '
+            f'<span class="mono">{e(b["serie"])}</span></span></div>'
+            f'<div class="billete-d">El número y la serie que el combinador ve más probables, juntos en una sola jugada. '
+            f'Hay {n_es(10000 * S)} billetes posibles ({n_es(S)} series × 10.000 números) y este tiene la misma '
+            f'probabilidad que cualquier otro de salir premiado.</div></div>')
+
+
+def seccion_billetes(S: dict) -> str:
+    Bi = S.get("billetes") or {}
+    if not Bi.get("jugados"):
+        return ""
+    filas = []
+    for r in Bi["lista"][:40]:
+        si = lambda v: '<span class="chip ok">sí</span>' if v else '<span class="tenue">no</span>'  # noqa: E731
+        num_txt = si(r["salio_numero"]) + (f' <small>con serie {e(r["serie_con"])}</small>' if r["salio_numero"] else "")
+        filas.append([e(fecha_corta(r["fecha"])), e(r["loteria"]), f'<span class="mono">{e(r["billete"])}</span>',
+                      num_txt, si(r["salio_serie"]), si(r["completo"]), e(fecha_corta(r["predicho_el"][:10]))])
+    kp = (kpi("Billetes evaluados", n_es(Bi["jugados"]), "uno por sorteo, guardado antes de jugarse")
+          + kpi("Billete completo", f'{Bi["completos"]} de {n_es(Bi["esperado_completo"], 3)}',
+                "número y serie exactos en algún premio, frente a lo esperado por azar")
+          + kpi("Solo el número", f'{Bi["salio_numero"]} de {n_es(Bi["esperado_numero"], 1)}',
+                "el número salió con otra serie")
+          + kpi("Solo la serie", f'{Bi["salio_serie"]} de {n_es(Bi["esperado_serie"], 1)}',
+                "la serie salió con otro número"))
+    return (f'<h3 id="billete">Billete ATLAS: número y serie juntos</h3>'
+            f'<p class="nota">Para cobrar hay que acertar las dos cosas a la vez. El billete une el número más probable '
+            f'del combinador con su serie más probable; aquí se revisa contra todos los premios del sorteo (secos y '
+            f'mayor). Los esperados son lo que daría un billete cualquiera.</p>'
+            f'<div class="kpis kpis-in">{kp}</div>'
+            + tabla(['Sorteo', 'Lotería', 'Billete', '¿Salió el número?', '¿Salió la serie?', '¿Billete completo?',
+                     'Anunciado el'], filas))
+
+
+def seccion_mundo(S: dict) -> str:
+    M = S.get("mundo") or {}
+    juegos = M.get("juegos") or []
+    if not juegos:
+        return ""
+    nombres = dict(calientes="Calientes", recientes="Recientes", frios="Fríos", azar="Al azar (control)")
+    desc = dict(calientes="las 5 bolas que más han salido en la matriz actual",
+                recientes=f"las 5 que más salieron en los últimos 50 sorteos",
+                frios="las 5 que menos han salido («están por salir»)", azar="5 bolas escogidas a ciegas")
+    bloques = []
+    for g in juegos:
+        if g.get("estado") != "ok":
+            motivo = g.get("error") or "todavía no hay sorteos descargados; aparecerán tras la próxima actualización automática"
+            bloques.append(f'<div class="mundo-j"><h3>{e(g.get("nombre", ""))}</h3><p class="vacio">{e(motivo)}</p></div>')
+            continue
+        bt = g["backtest"]; u = g["uniformidad"]; ub = g["uniformidad_bonus"]
+        bola = lambda n, bonus=False: f'<span class="bola{" bola-b" if bonus else ""}">{n}</span>'  # noqa: E731
+        jug = []
+        for k in ("calientes", "recientes", "frios", "azar"):
+            j = g["jugadas"][k]; b = bt[k]
+            jug.append(f'<div class="met{" met-control" if k == "azar" else ""}"><div class="met-t">{nombres[k]}</div>'
+                       f'<div class="met-d">{desc[k]}</div><div class="chips">'
+                       + "".join(bola(n) for n in j["blancas"]) + bola(j["bonus"], True)
+                       + f'</div><div class="met-r">Probada en {n_es(b["sorteos"])} sorteos: {n_es(b["aciertos"])} bolas '
+                         f'acertadas frente a {n_es(b["esperado"], 1)} por azar ({n_es(b["promedio"], 2)} por sorteo); '
+                         f'3 o más en {b["tres_o_mas"]} sorteos.</div></div>')
+        ult = "".join(f'<li>{e(fecha_corta(x["fecha"]))}: ' + "".join(bola(n) for n in x["blancas"]) + bola(x["bonus"], True)
+                      + '</li>' for x in g["ultimos"])
+        mas = ", ".join(f'{x["bola"]} ({x["veces"]})' for x in g["mas_salidas"])
+        menos = ", ".join(f'{x["bola"]} ({x["veces"]})' for x in g["menos_salidas"])
+        v = g["veredicto"]
+        bloques.append(
+            f'<div class="mundo-j"><h3>{e(g["nombre"])} <span class="tenue">· {e(g["pais"])}</span></h3>'
+            f'<p class="nota">{e(g["nota"])} Juega {e(g["dias"])}; próximo sorteo: '
+            f'{e(fecha_larga(g["proximo"])) if g.get("proximo") else "—"}. Analizados {n_es(g["sorteos"])} sorteos '
+            f'({e(fecha_corta(g["desde"]))} a {e(fecha_corta(g["hasta"]))}).</p>'
+            f'<p class="aviso">{e(v["texto"])}</p>'
+            f'<div class="grid2"><div><h4>Últimos sorteos</h4><ul class="lista ult">{ult}</ul></div>'
+            f'<div><h4>¿Salen todas por igual?</h4><p>Bolas blancas: p = {n_es(u["p"], 3)} · {e(g["bonus_nombre"])}: '
+            f'p = {n_es(ub["p"], 3)} <span class="tenue">(por debajo de 0,001 habría que mirar con lupa)</span>.</p>'
+            f'<p class="tenue">Más salidas: {e(mas)}. Menos salidas: {e(menos)}. Lo normal es '
+            f'{n_es(g["esperado_por_bola"], 1)} por bola.</p></div></div>'
+            f'<h4>Jugadas para el próximo sorteo</h4><div class="metodos">{"".join(jug)}</div>'
+            f'<p class="tenue">Premio mayor: 1 entre {n_es(g["probabilidad_premio_mayor"])} por jugada, use la estrategia '
+            f'que use. Fuente: {e(g["fuente"])}.</p></div>')
+    return (f'<section id="mundo"><h2>Loterías del mundo</h2>'
+            f'<p class="nota">La misma pregunta de ATLAS aplicada a las loterías más grandes del mundo, con sus sorteos '
+            f'oficiales completos. Cada estrategia se prueba sorteo a sorteo usando solo lo que se sabía antes de cada '
+            f'uno, y se compara con una jugada al azar.</p>{"".join(bloques)}</section>')
 
 
 def seccion_recientes(S: dict) -> str:
@@ -610,10 +706,12 @@ def render(S: dict) -> str:
                '<a href="#numeros">Números posibles</a>'
                f'<a href="#aciertos">Aciertos{cnt}</a>'
                '<a href="#recientes">Últimos sorteos</a><a href="#agregar">Agregar resultados</a>'
+               '<a href="#mundo">Loterías del mundo</a>'
                '<a href="#series">Series</a><a href="#evidencia">Evidencia</a><a href="#datos">Datos</a></nav>')
     out.append(seccion_numeros(S))
     out.append(seccion_aciertos(S))
     out.append(seccion_recientes(S))
+    out.append(seccion_mundo(S))
     out.append(seccion_series(S))
     out.append(seccion_agregar(S))
 
@@ -857,6 +955,18 @@ border:1px solid var(--ring);border-radius:999px;background:var(--surface)}
 .acierto-box{background:var(--okbg);border-radius:8px;padding:8px 12px;margin-bottom:8px}
 .acierto-box .lista{color:var(--ink)}
 .kpis-in{margin:12px 0}
+.billete{border:2px solid var(--accent);border-radius:12px;padding:12px 16px;margin:4px 0 12px;background:var(--plane)}
+.billete-t{font-size:.8rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.04em}
+.billete-n{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:.1em 0}
+.billete-n>.mono{font-size:2.2rem;font-weight:700;letter-spacing:.06em}
+.billete-s{font-size:1rem;color:var(--ink2)}.billete-s .mono{font-size:1.5rem;font-weight:700;color:var(--ink)}
+.billete-d{font-size:.82rem;color:var(--muted);max-width:80ch}
+.mundo-j{border-top:1px solid var(--grid);padding-top:8px;margin-top:16px}.mundo-j:first-of-type{border-top:0}
+h4{font-size:.92rem;margin:1em 0 .3em}
+.bola{display:inline-flex;align-items:center;justify-content:center;width:2em;height:2em;border-radius:50%;
+border:1px solid var(--base);background:var(--surface);font-weight:650;font-variant-numeric:tabular-nums;font-size:.9rem;margin:1px}
+.bola-b{background:var(--s2);border-color:var(--s2);color:#fff}
+.ult li{list-style:none;margin:2px 0}.ult{padding-left:0}
 </style></head><body><main>
 {{CUERPO}}
 </main></body></html>"""
@@ -910,6 +1020,17 @@ def render_md(S: dict) -> str:
             for d in A["lista"]:
                 L.append(f"| {fecha_corta(d['fecha'])} | {d['loteria']} | {d['numero']}-{d['serie']} | {d['tipo']} | "
                          f"{', '.join(d['metodos'])} |")
+    Bi = S.get("billetes") or {}
+    if Bi.get("jugados"):
+        L += ["", "## Billete ATLAS (número y serie)", "",
+              f"{Bi['jugados']} billetes evaluados · completos: {Bi['completos']} (esperado {n_es(Bi['esperado_completo'], 3)}) · "
+              f"solo número: {Bi['salio_numero']} · solo serie: {Bi['salio_serie']}"]
+    for g in (S.get("mundo") or {}).get("juegos", []):
+        if g.get("estado") == "ok":
+            j = g["jugadas"]["calientes"]
+            L += ["", f"## {g['nombre']} ({g['pais']})", "",
+                  f"{g['sorteos']} sorteos analizados · uniformidad p = {n_es(g['uniformidad']['p'], 3)} · {g['veredicto']['texto']}",
+                  f"Jugada calientes: {' '.join(map(str, j['blancas']))} + {j['bonus']}"]
     rec = S.get("recientes", [])
     if rec:
         L += ["", "## Últimos sorteos", "", "| Fecha | Lotería | Premio mayor | Secos | Estado |", "|---|---|---|---|---|"]

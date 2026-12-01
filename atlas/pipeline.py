@@ -49,6 +49,9 @@ def _registro_predicciones(M, S, hoy, ahora):
             continue
         for tipo in ("seco", "mayor"):
             p = M.predecir(tipo, slug, fecha)
+            b = _billete(p)
+            if b:
+                p["billete"] = b
             if tipo == "mayor":
                 p["top_numeros"] = p["top_numeros"][:5]; p["prob_top_numeros"] = p["prob_top_numeros"][:5]
             preds.append(p)
@@ -62,6 +65,15 @@ def _registro_predicciones(M, S, hoy, ahora):
     open(path, "w", encoding="utf-8").write(cuerpo)
     open(path + ".sha256", "w").write(hashlib.sha256(cuerpo.encode()).hexdigest() + "\n")
     return preds
+
+
+def _billete(p: dict) -> dict | None:
+    """Billete ATLAS: el número más probable del combinador con la serie más probable del combinador."""
+    ls = p.get("listas_series") or {}
+    if p.get("tipo") != "seco" or not p.get("top_numeros") or not ls.get("series_combinador"):
+        return None
+    return dict(numero=p["top_numeros"][0], serie=ls["series_combinador"][0],
+                series_en_juego=int(p.get("series_en_juego") or 0))
 
 
 def _evaluar_registro(secos, mayores):
@@ -78,7 +90,7 @@ def _evaluar_registro(secos, mayores):
             if k not in vistos:
                 vistos[k] = (gen, p)
     S = secos[secos.clase == "seco"]
-    filas = []; filas_met = []
+    filas = []; filas_met = []; filas_bil = []
     for (slug, fecha, tipo), (gen, p) in vistos.items():
         d = dt.date.fromisoformat(fecha)
         cand = [(d + dt.timedelta(days=j)).isoformat() for j in (0, 1, 2, 3, -1)]
@@ -94,6 +106,20 @@ def _evaluar_registro(secos, mayores):
             continue                              # se generó cuando el sorteo ya podía conocerse
         top = set(p["top_numeros"]); n = len(g)
         hits = g[g.numero.isin(top)].numero.tolist()
+        bil = _billete(p) if tipo == "seco" else None
+        if bil:
+            todos = pd.concat([secos[(secos.slug == slug) & (secos.fecha == real)][["numero", "serie"]],
+                               mayores[(mayores.slug == slug) & (mayores.fecha == real)][["numero", "serie"]]])
+            ser = todos.serie.astype(str).str.zfill(3)
+            n_sal = todos.numero == bil["numero"]; s_sal = ser == bil["serie"]
+            S_ = bil["series_en_juego"] or 1000
+            filas_bil.append(dict(loteria=NOMBRE.get(slug, slug), slug=slug, fecha=real, predicho_el=gen,
+                                  billete=f"{bil['numero']}-{bil['serie']}", premios=int(len(todos)),
+                                  salio_numero=bool(n_sal.any()), salio_serie=bool(s_sal.any()),
+                                  completo=bool((n_sal & s_sal).any()),
+                                  serie_con=" ".join(todos[n_sal].serie.astype(str).str.zfill(3)),
+                                  esperado_completo=len(todos) / (1e4 * S_), esperado_numero=len(todos) / 1e4,
+                                  esperado_serie=len(todos) / S_))
         u = p["ultima_cifra"][0]["cifra"]
         filas.append(dict(loteria=NOMBRE.get(slug, slug), slug=slug, fecha=real, tipo=tipo, predicho_el=gen,
                           premios=n, top=len(top), aciertos=len(hits), esperado_azar=n * len(top) / 1e4,
@@ -118,7 +144,17 @@ def _evaluar_registro(secos, mayores):
     reg = pd.DataFrame(filas, columns=cols).sort_values(["fecha", "slug", "tipo"]) if filas else pd.DataFrame(columns=cols)
     met = pd.DataFrame(filas_met, columns=["slug", "fecha", "metodo", "premios", "aciertos", "esperado", "numeros_acertados",
                                            "tipo", "predicho_el"])
+    _evaluar_registro.billetes = filas_bil
     return reg, met
+
+
+def _resumen_billetes(filas: list[dict]) -> dict:
+    filas = sorted(filas, key=lambda r: (r["fecha"], r["loteria"]), reverse=True)
+    tot = lambda k: sum(r[k] for r in filas)  # noqa: E731
+    return dict(lista=filas[:120], jugados=len(filas), completos=sum(r["completo"] for r in filas),
+                salio_numero=sum(r["salio_numero"] for r in filas), salio_serie=sum(r["salio_serie"] for r in filas),
+                esperado_completo=tot("esperado_completo"), esperado_numero=tot("esperado_numero"),
+                esperado_serie=tot("esperado_serie"))
 
 
 def _p_poisson(k: int, mu: float) -> float:
@@ -156,6 +192,8 @@ def _aciertos_registrados(met_reg: pd.DataFrame, secos: pd.DataFrame, mayores: p
         elif d["metodo"] not in agrup[k]["ids"]:
             agrup[k]["metodos"].append(d["metodo_nombre"]); agrup[k]["ids"].append(d["metodo"])
             agrup[k]["predicho_el"] = min(agrup[k]["predicho_el"], d["predicho_el"])
+    for d in agrup.values():
+        d["solo_control"] = all(i == "azar" for i in d["ids"])
     lista = sorted(agrup.values(), key=lambda d: (d["fecha"], d["loteria"]), reverse=True)
     por_metodo = []
     for met, g in met_reg.groupby("metodo"):
@@ -167,7 +205,7 @@ def _aciertos_registrados(met_reg: pd.DataFrame, secos: pd.DataFrame, mayores: p
     por_metodo.sort(key=lambda m: orden.index(m["id"]) if m["id"] in orden else 99)
     por_lot = []
     for slug, g in num.groupby("slug"):
-        hits = [d for d in lista if d["slug"] == slug]
+        hits = [d for d in lista if d["slug"] == slug and not d["solo_control"]]
         por_lot.append(dict(slug=slug, loteria=NOMBRE.get(slug, slug), sorteos=int(g[["fecha"]].drop_duplicates().shape[0]),
                             aciertos=len(hits), numeros=[f"{d['numero']}-{d['serie']}" for d in hits]))
     por_lot.sort(key=lambda x: (-x["aciertos"], x["loteria"]))
@@ -386,12 +424,18 @@ def ejecutar(descargar: bool = True, hoy: dt.date | None = None) -> dict:
         economia=_economia(),
         metodos=_marcador(R["metodos"], reg_met),
         aciertos_registrados=_aciertos_registrados(reg_met, t["secos"], t["mayores"]),
+        billetes=_resumen_billetes(getattr(_evaluar_registro, "billetes", [])),
         series=series.analizar(M),
         series_en_juego={k: int(v) for k, v in M.S.items()},
         recientes=_recientes(t["secos"], t["mayores"], t["faltantes"], hoy),
         repo=_repo()[0], rama=_repo()[1],
         consulta=_consulta(t["secos"], t["mayores"]),
     )
+    try:
+        from . import mundo
+        estado["mundo"] = mundo.actualizar(descargar, hoy)
+    except Exception as ex:  # noqa: BLE001
+        estado["mundo"] = dict(error=f"{type(ex).__name__}: {ex}", juegos=[])
     try:
         estado["preregistro"] = preregistro.evaluar(t["secos"], t["mayores"])
     except Exception as ex:  # noqa: BLE001

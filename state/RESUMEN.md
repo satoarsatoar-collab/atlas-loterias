@@ -1,6 +1,6 @@
 # ATLAS · Todo sigue siendo compatible con el azar
 
-_Actualizado mar 1 dic 2026 17:31 (Colombia) · último sorteo con datos: lun 30 nov 2026_
+_Actualizado mar 1 dic 2026 18:56 (Colombia) · último sorteo con datos: lun 30 nov 2026_
 
 > **Azar.** Tras 45 días y 3.989 premios nuevos, ningún patrón ni combinación le gana al azar de forma sostenida.
 
@@ -272,7 +272,7 @@ Jugada calientes: 3 10 17 31 42 + 12
 
 ## Datos
 
-- Descarga automática: ok · sorteos nuevos: 2
+- Descarga automática: ok · sorteos nuevos: 0
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
 

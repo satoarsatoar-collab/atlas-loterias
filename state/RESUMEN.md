@@ -1,6 +1,6 @@
 # ATLAS · Todo sigue siendo compatible con el azar
 
-_Actualizado lun 30 nov 2026 11:58 (Colombia) · último sorteo con datos: sáb 28 nov 2026_
+_Actualizado lun 30 nov 2026 19:13 (Colombia) · último sorteo con datos: sáb 28 nov 2026_
 
 > **Azar.** Tras 43 días y 3.894 premios nuevos, ningún patrón ni combinación le gana al azar de forma sostenida.
 

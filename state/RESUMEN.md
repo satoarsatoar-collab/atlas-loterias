@@ -1,13 +1,13 @@
 # ATLAS · Todo sigue siendo compatible con el azar
 
-_Actualizado mar 1 dic 2026 18:56 (Colombia) · último sorteo con datos: lun 30 nov 2026_
+_Actualizado mié 2 dic 2026 04:17 (Colombia) · último sorteo con datos: mar 1 dic 2026_
 
-> **Azar.** Tras 45 días y 3.989 premios nuevos, ningún patrón ni combinación le gana al azar de forma sostenida.
+> **Azar.** Tras 46 días y 3.991 premios nuevos, ningún patrón ni combinación le gana al azar de forma sostenida.
 
 | Indicador | Valor |
 |---|---|
-| Premios guardados | 8.747 secos independientes · 1.474 mayores |
-| Seguimiento en datos nuevos | 45 días · 3.989 premios |
+| Premios guardados | 8.747 secos independientes · 1.476 mayores |
+| Seguimiento en datos nuevos | 46 días · 3.991 premios |
 | Patrones vigilados | 1.463 (validar uno exige E ≥ 14.620) |
 | Combinador principal | E = 0,65 (datos nuevos; se valida con E ≥ 20) |
 | Validados / en observación | 0 / 0 |
@@ -41,24 +41,6 @@ _Actualizado mar 1 dic 2026 18:56 (Colombia) · último sorteo con datos: lun 30
 | Al azar (control) | 2 | 4,8 | 1 de 3,9 | 1 de 3,7 |
 | Series · combinador | 157 | 155,8 | 132 de 126,9 | 122 de 121,6 |
 | Series · al azar (control) | 159 | 155,8 | 117 de 126,9 | 113 de 121,6 |
-
-**Cruz Roja · mar 1 dic**
-
-- Combinador ATLAS: `6571 6572 8571 6576 6573 1571 6579 6578 8572 6574`
-- Calientes: `1573 1973 1563 1963 1273 1263 1575 1975 1073 1565`
-- Recientes: `8579 8575 8573 8576 8279 8599 8275 8879 6579 8595`
-- Fríos: `0438 0434 2438 2434 0430 2430 2334 0330 2330 2338`
-- Del mayor anterior: `3572 2753 2357 2375 2537 2573 2735 3257 3275 3527`
-- Al azar (control): `3315 0807 0447 9780 6670 4088 9045 8461 4886 8258`
-
-**Huila · mar 1 dic**
-
-- Combinador ATLAS: `6542 6572 6548 9542 6578 9572 9548 5542 9578 6541`
-- Calientes: `7548 7948 7578 7448 7648 5548 6548 7048 7508 7978`
-- Recientes: `9548 9578 6548 6578 7548 9508 7578 6508 5548 7508`
-- Fríos: `8667 8661 8627 8621 8660 2667 2661 8620 2627 2621`
-- Del mayor anterior: `2227 7222 2272 2722`
-- Al azar (control): `1282 2383 3768 8038 1546 7802 0215 7842 9970 9094`
 
 **Manizales · mié 2 dic**
 
@@ -170,21 +152,48 @@ _Actualizado mar 1 dic 2026 18:56 (Colombia) · último sorteo con datos: lun 30
 
 **Cruz Roja · mié 9 dic**
 
-- Combinador ATLAS: `1571 4571 1579 6571 1572 1971 8571 4579 1573 1578`
+- Combinador ATLAS: `1571 1579 4571 4579 6571 6579 1576 1971 8571 1979`
 - Calientes: `1573 1973 1563 1963 1273 1263 1575 1975 1073 1565`
 - Recientes: `8575 8595 4575 8579 4595 8573 6575 8593 8599 4573`
 - Fríos: `0644 7644 5644 9644 7614 0614 7648 0634 7634 0648`
-- Del mayor anterior: `3572 2753 2357 2375 2537 2573 2735 3257 3275 3527`
+- Del mayor anterior: `3877 7783 3778 3787 7378 7387 7738 7837 7873 8377`
 - Al azar (control): `8140 2345 0148 0609 2647 2996 0236 6906 5116 3979`
+
+**Manizales · mié 9 dic**
+
+- Combinador ATLAS: `4789 4799 4779 4749 4769 4739 4709 4759 4719 4729`
+- Calientes: `5704 5734 5700 5104 5702 5794 5730 5764 5784 5134`
+- Recientes: `4767 4717 4747 4769 4567 4757 4749 4719 4467 4517`
+- Fríos: `0223 7223 0220 0203 0283 6223 0273 7220 7203 7283`
+- Del mayor anterior: `0388 8830 0838 0883 3088 3808 3880 8038 8083 8308`
+- Al azar (control): `4063 9674 4698 4495 1486 9043 1235 0103 8297 3609`
 
 **Huila · mié 9 dic**
 
-- Combinador ATLAS: `6572 6542 6502 4572 6582 6578 4542 6592 6548 6532`
+- Combinador ATLAS: `6579 6549 6509 4579 6589 4549 6599 6578 6539 4509`
 - Calientes: `7548 7948 7578 7448 7648 5548 6548 7048 7508 7978`
 - Recientes: `6508 6509 9508 6502 6538 6578 9509 7508 6539 0508`
 - Fríos: `3866 3666 8866 8666 3861 3661 3826 1866 3066 2866`
-- Del mayor anterior: `2227 7222 2272 2722`
+- Del mayor anterior: `2171 1712 1127 1172 1217 1271 1721 2117 2711 7112`
 - Al azar (control): `2053 7208 3916 8830 9004 8854 0671 0787 4686 9777`
+
+**Meta · mié 9 dic**
+
+- Combinador ATLAS: `2431 9431 2471 9471 5431 6431 2433 2441 9433 2411`
+- Calientes: `2333 9333 5333 2331 2313 2336 7333 9331 5331 2433`
+- Recientes: `0471 9401 9471 0401 2401 6471 6401 2471 9461 9441`
+- Fríos: `8827 1827 1227 8227 3827 1817 8817 3227 8897 1857`
+- Del mayor anterior: `4515 5154 1455 1545 1554 4155 4551 5145 5415 5451`
+- Al azar (control): `3203 9940 2729 2510 3227 7057 1220 0427 3446 2231`
+
+**Valle · mié 9 dic**
+
+- Combinador ATLAS: `4579 4576 4572 4589 4578 4575 4577 4586 4599 4571`
+- Calientes: `4677 4676 4672 4617 4616 4612 4670 4696 4697 4679`
+- Recientes: `4565 4569 4969 4965 4509 4579 4515 4549 4519 4505`
+- Fríos: `0353 0354 1354 1353 0350 0357 0054 0053 9353 9354`
+- Del mayor anterior: `1335 5331 1353 1533 3135 3153 3315 3351 3513 3531`
+- Al azar (control): `1572 3281 4562 5475 1887 3858 4052 5202 6975 9558`
 
 ## Series
 
@@ -246,13 +255,15 @@ Jugada calientes: 21 28 32 61 64 + 14
 
 ## Mega Millions (Estados Unidos)
 
-948 sorteos analizados · uniformidad p = 0,512 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
+949 sorteos analizados · uniformidad p = 0,484 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
 Jugada calientes: 3 10 17 31 42 + 12
 
 ## Últimos sorteos
 
 | Fecha | Lotería | Premio mayor | Secos | Estado |
 |---|---|---|---|---|
+| mar 1 dic | Huila | 2171-086 | 0 | sin secos |
+| mar 1 dic | Cruz Roja | 3877-106 | 0 | sin secos |
 | lun 30 nov | Tolima | 1253-007 | 50 | completo |
 | lun 30 nov | Cundinamarca | 4338-040 | 69 | completo |
 | sáb 28 nov | Cauca | 1238-109 | 36 | completo |
@@ -267,13 +278,12 @@ Jugada calientes: 3 10 17 31 42 + 12
 | mié 25 nov | Manizales | 0388-013 | 58 | completo |
 | mar 24 nov | Huila | 2227-051 | 31 | completo |
 | mar 24 nov | Cruz Roja | 3572-275 | 45 | completo |
-| lun 23 nov | Tolima | 1625-182 | 50 | completo |
-| lun 23 nov | Cundinamarca | 5486-220 | 78 | completo |
 
 ## Datos
 
-- Descarga automática: ok · sorteos nuevos: 0
+- Descarga automática: ok · sorteos nuevos: 2
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
+- Sorteos sin secos (últimas 4 semanas): Cruz Roja 1 dic, Huila 1 dic
 
 El tablero completo está en `site/index.html` (o en GitHub Pages si lo activó).

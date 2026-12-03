@@ -1,6 +1,6 @@
 # ATLAS · Todo sigue siendo compatible con el azar
 
-_Actualizado jue 3 dic 2026 00:05 (Colombia) · último sorteo con datos: mié 2 dic 2026_
+_Actualizado jue 3 dic 2026 08:40 (Colombia) · último sorteo con datos: mié 2 dic 2026_
 
 > **Azar.** Tras 47 días y 4.041 premios nuevos, ningún patrón ni combinación le gana al azar de forma sostenida.
 
@@ -242,8 +242,8 @@ _Actualizado jue 3 dic 2026 00:05 (Colombia) · último sorteo con datos: mié 2
 
 ## Powerball (Estados Unidos)
 
-1440 sorteos analizados · uniformidad p = 0,159 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
-Jugada calientes: 21 28 32 61 64 + 14
+1441 sorteos analizados · uniformidad p = 0,156 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
+Jugada calientes: 21 23 28 61 64 + 14
 
 ## Mega Millions (Estados Unidos)
 
@@ -274,7 +274,7 @@ Jugada calientes: 3 10 17 31 42 + 12
 
 ## Datos
 
-- Descarga automática: ok · sorteos nuevos: 5
+- Descarga automática: ok · sorteos nuevos: 3
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
 - Sorteos sin secos (últimas 4 semanas): Manizales 2 dic, Meta 2 dic, Valle 2 dic

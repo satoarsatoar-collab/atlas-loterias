@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-03T00:05:38-05:00",
+ "generado": "2026-12-03T08:40:42-05:00",
  "hoy": "2026-12-03",
  "inicio_prospectivo": "2026-10-17",
  "dias_prospectivos": 47,
  "premios_prospectivos": 4041,
  "migrado_ahora": false,
  "datos": {
-  "generado": "2026-12-03T00:05:59-05:00",
+  "generado": "2026-12-03T08:40:56-05:00",
   "mayores": 1479,
   "mayores_prospectivos": 93,
   "sorteos_con_secos": 198,
@@ -301,8 +301,8 @@
   "cuantias_completadas": 0
  },
  "descarga": {
-  "intentos": 10,
-  "sorteos_nuevos": 5,
+  "intentos": 6,
+  "sorteos_nuevos": 3,
   "errores": [
    "Manizales 2026-12-02: LoteríaYa publicó el premio mayor pero no la lista de secos (puede agregarla a mano)",
    "Meta 2026-12-02: LoteríaYa publicó el premio mayor pero no la lista de secos (puede agregarla a mano)",
@@ -310,9 +310,9 @@
   ],
   "estado": "ok",
   "reporte": {
-   "filas_agregadas": 57,
+   "filas_agregadas": 0,
    "cuantias_completadas": 0,
-   "sin_cambio": 2,
+   "sin_cambio": 3,
    "conflictos": [],
    "avisos": []
   }
@@ -114137,7 +114137,7 @@
   "descarga": {
    "powerball": {
     "estado": "ok",
-    "sorteos": 2032
+    "sorteos": 2033
    },
    "megamillions": {
     "estado": "ok",
@@ -114157,22 +114157,22 @@
     "probabilidad_premio_mayor": 292201338,
     "fuente": "data.ny.gov (Estado de Nueva York)",
     "estado": "ok",
-    "sorteos": 1440,
+    "sorteos": 1441,
     "desde": "2015-10-07",
-    "hasta": "2026-11-30",
-    "sorteos_bonus": 1440,
+    "hasta": "2026-12-02",
+    "sorteos_bonus": 1441,
     "proximo": "2026-12-05",
     "uniformidad": {
-     "chi2": 79.6,
+     "chi2": 79.74,
      "gl": 68,
-     "p": 0.1586
+     "p": 0.156
     },
     "uniformidad_bonus": {
-     "chi2": 24.02,
+     "chi2": 23.46,
      "gl": 25,
-     "p": 0.5186
+     "p": 0.5509
     },
-    "esperado_por_bola": 104.3,
+    "esperado_por_bola": 104.4,
     "mas_salidas": [
      {
       "bola": 21,
@@ -114187,11 +114187,11 @@
       "veces": 126
      },
      {
-      "bola": 23,
-      "veces": 121
+      "bola": 28,
+      "veces": 122
      },
      {
-      "bola": 28,
+      "bola": 23,
       "veces": 121
      }
     ],
@@ -114214,15 +114214,15 @@
      },
      {
       "bola": 34,
-      "veces": 87
+      "veces": 88
      }
     ],
     "jugadas": {
      "calientes": {
       "blancas": [
        21,
+       23,
        28,
-       32,
        61,
        64
       ],
@@ -114231,9 +114231,9 @@
      "recientes": {
       "blancas": [
        4,
+       29,
        42,
-       51,
-       57,
+       44,
        58
       ],
       "bonus": 14
@@ -114250,50 +114250,61 @@
      },
      "azar": {
       "blancas": [
-       3,
-       5,
        9,
-       16,
-       33
+       34,
+       45,
+       46,
+       54
       ],
-      "bonus": 13
+      "bonus": 23
      }
     },
     "backtest": {
      "calientes": {
-      "sorteos": 1340,
-      "aciertos": 508,
-      "esperado": 485.5,
-      "promedio": 0.379,
-      "p": 0.1373,
+      "sorteos": 1341,
+      "aciertos": 509,
+      "esperado": 485.9,
+      "promedio": 0.38,
+      "p": 0.1307,
       "tres_o_mas": 1
      },
      "frios": {
-      "sorteos": 1340,
-      "aciertos": 476,
-      "esperado": 485.5,
-      "promedio": 0.355,
-      "p": 0.6779,
+      "sorteos": 1341,
+      "aciertos": 477,
+      "esperado": 485.9,
+      "promedio": 0.356,
+      "p": 0.6666,
       "tres_o_mas": 3
      },
      "recientes": {
-      "sorteos": 1340,
+      "sorteos": 1341,
       "aciertos": 503,
-      "esperado": 485.5,
+      "esperado": 485.9,
       "promedio": 0.375,
-      "p": 0.1977,
+      "p": 0.2028,
       "tres_o_mas": 1
      },
      "azar": {
-      "sorteos": 1340,
+      "sorteos": 1341,
       "aciertos": 497,
-      "esperado": 485.5,
+      "esperado": 485.9,
       "promedio": 0.371,
-      "p": 0.2883,
+      "p": 0.2944,
       "tres_o_mas": 1
      }
     },
     "ultimos": [
+     {
+      "fecha": "2026-12-02",
+      "blancas": [
+       1,
+       28,
+       34,
+       39,
+       44
+      ],
+      "bonus": 16
+     },
      {
       "fecha": "2026-11-30",
       "blancas": [
@@ -114337,17 +114348,6 @@
        58
       ],
       "bonus": 19
-     },
-     {
-      "fecha": "2026-11-21",
-      "blancas": [
-       5,
-       29,
-       33,
-       36,
-       45
-      ],
-      "bonus": 22
      }
     ],
     "veredicto": {

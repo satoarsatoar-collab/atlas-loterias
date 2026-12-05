@@ -1,15 +1,15 @@
 # ATLAS · Hay patrones en observación, ninguno validado
 
-_Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4 dic 2026_
+_Actualizado sáb 5 dic 2026 14:26 (Colombia) · último sorteo con datos: vie 4 dic 2026_
 
 > **En observación.** Algún patrón superó E = 20 en datos nuevos. Con más de mil patrones vigilados esto ocurre por azar con frecuencia; solo cuenta si pasa la corrección e-BH.
 
 | Indicador | Valor |
 |---|---|
-| Premios guardados | 9.008 secos independientes · 1.484 mayores |
-| Seguimiento en datos nuevos | 49 días · 4.260 premios |
+| Premios guardados | 9.051 secos independientes · 1.484 mayores |
+| Seguimiento en datos nuevos | 49 días · 4.303 premios |
 | Patrones vigilados | 1.463 (validar uno exige E ≥ 14.620) |
-| Combinador principal | E = 0,63 (datos nuevos; se valida con E ≥ 20) |
+| Combinador principal | E = 0,66 (datos nuevos; se valida con E ≥ 20) |
 | Validados / en observación | 0 / 1 |
 
 ## Patrones con más evidencia
@@ -37,14 +37,14 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 | Calientes | 0 | 4,8 | 5 de 4,2 | 5 de 4,0 |
 | Recientes | 2 | 4,8 | 3 de 4,2 | 4 de 4,0 |
 | Fríos | 3 | 4,8 | 2 de 4,2 | 3 de 4,0 |
-| Del mayor anterior | 4 | 4,6 | 2 de 4,1 | 5 de 3,9 |
+| Del mayor anterior | 4 | 4,6 | 2 de 4,1 | 5 de 4,0 |
 | Al azar (control) | 2 | 4,8 | 1 de 4,2 | 1 de 4,0 |
-| Series · combinador | 157 | 155,8 | 144 de 137,1 | 136 de 131,8 |
-| Series · al azar (control) | 159 | 155,8 | 123 de 137,1 | 119 de 131,8 |
+| Series · combinador | 157 | 155,8 | 145 de 138,0 | 137 de 132,7 |
+| Series · al azar (control) | 159 | 155,8 | 124 de 138,0 | 120 de 132,7 |
 
 **Boyacá · sáb 5 dic**
 
-- Combinador ATLAS: `4546 4586 4576 4596 6546 4746 1546 9546 3546 5546`
+- Combinador ATLAS: `4546 4586 4576 4596 6546 4746 1546 9546 6586 3546`
 - Calientes: `4896 4836 4846 3896 3836 5896 0896 4806 5836 0836`
 - Recientes: `6496 6491 0496 6296 6497 6406 6291 0491 6446 6596`
 - Fríos: `7172 2172 7372 2372 2173 7173 7122 7152 2152 2122`
@@ -53,7 +53,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Cauca · sáb 5 dic**
 
-- Combinador ATLAS: `4692 4642 4672 4792 4652 4742 4772 4752 4693 4682`
+- Combinador ATLAS: `4642 4692 4672 4652 4742 4792 4772 4752 4682 4648`
 - Calientes: `7953 7952 1953 1952 6952 6953 7973 7972 1972 1973`
 - Recientes: `1693 1653 9693 6693 9653 6653 1643 1753 1793 1053`
 - Fríos: `4209 4269 4309 4308 4368 4369 4268 4208 5208 0269`
@@ -62,7 +62,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Cundinamarca · lun 7 dic**
 
-- Combinador ATLAS: `4548 4748 4448 4848 4948 4541 4648 4588 4248 4148`
+- Combinador ATLAS: `4548 4748 4848 4448 4948 4588 4648 4248 4048 4148`
 - Calientes: `8739 2739 4739 8738 8839 8439 8749 2738 2839 8939`
 - Recientes: `4839 4939 4819 4838 4849 9839 4919 4830 4938 4818`
 - Fríos: `2195 2125 2395 3195 2105 1195 2295 2595 2192 2325`
@@ -71,7 +71,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Tolima · lun 7 dic**
 
-- Combinador ATLAS: `8171 8173 4171 8179 8181 4173 4179 9171 8183 4181`
+- Combinador ATLAS: `8171 8181 4171 8173 8179 4181 9171 8183 4173 8189`
 - Calientes: `9209 9109 9101 9204 9104 9201 8109 8209 9208 9108`
 - Recientes: `8109 8100 8509 8500 6109 2109 0109 8209 8189 8199`
 - Fríos: `3323 3023 3327 3343 3027 3043 3363 3347 3313 3333`
@@ -89,7 +89,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Manizales · mié 9 dic**
 
-- Combinador ATLAS: `4781 4741 4771 4791 4731 4701 4751 4761 4581 4711`
+- Combinador ATLAS: `4781 4741 4771 4791 4751 4731 4701 4761 4581 4711`
 - Calientes: `5732 5734 5702 5704 5792 5730 5794 5772 5700 5774`
 - Recientes: `4757 4759 4752 4779 4749 4747 4777 4772 4742 4739`
 - Fríos: `0020 0023 0025 7020 0320 8020 0028 0024 6020 3020`
@@ -98,7 +98,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Huila · mié 9 dic**
 
-- Combinador ATLAS: `4541 4549 6541 6549 4540 4548 4571 4579 9541 9549`
+- Combinador ATLAS: `4541 4549 6541 6549 4540 4548 9541 6540 6548 4571`
 - Calientes: `7548 7648 7948 7448 7578 6548 4548 7048 7148 5548`
 - Recientes: `9548 6548 7548 9578 6578 6508 9508 0548 6549 9549`
 - Fríos: `3264 3226 3224 3026 3024 3064 3266 3066 3056 2024`
@@ -107,7 +107,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Meta · mié 9 dic**
 
-- Combinador ATLAS: `9481 0481 3481 6481 4481 2481 7481 9441 9471 1481`
+- Combinador ATLAS: `9481 0481 3481 6481 4481 2481 7481 9441 1481 9471`
 - Calientes: `9333 2333 2313 9313 7333 5333 7313 2433 9433 5313`
 - Recientes: `9403 9401 0403 0401 3401 3403 0481 9483 9481 0483`
 - Fríos: `8827 5827 8825 8897 1827 8227 5825 8820 8837 8895`
@@ -116,7 +116,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Valle · mié 9 dic**
 
-- Combinador ATLAS: `4576 4546 4575 4545 4586 4596 4536 4573 4776 4976`
+- Combinador ATLAS: `4576 4546 4575 4545 4586 4596 4573 4776 4536 4676`
 - Calientes: `4677 4676 4617 4616 4672 4577 4612 4697 4576 4517`
 - Recientes: `4505 4509 4545 4549 4515 4405 4905 4519 4501 4507`
 - Fríos: `0354 9354 0353 0254 9353 0358 0384 0364 9358 0253`
@@ -125,7 +125,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Bogotá · jue 10 dic**
 
-- Combinador ATLAS: `4584 4574 4544 4581 4586 4571 4576 4541 4546 4580`
+- Combinador ATLAS: `4584 4544 4574 4581 4586 4580 4541 4571 4546 4576`
 - Calientes: `2351 1351 2851 2951 2551 2354 1851 1551 1951 2371`
 - Recientes: `1571 1521 1071 1541 1561 1021 1579 1871 1529 1061`
 - Fríos: `5202 5282 5702 5782 5232 5292 5212 6202 7202 5712`
@@ -134,7 +134,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Quindío · jue 10 dic**
 
-- Combinador ATLAS: `4281 4283 4286 4282 4285 4289 4288 4287 4280 4284`
+- Combinador ATLAS: `4281 4283 4286 4285 4282 4289 4288 4287 4280 4284`
 - Calientes: `3283 3281 3282 3285 3289 3293 3287 7283 4283 3280`
 - Recientes: `2383 2283 2583 2385 2585 2281 2285 2381 2581 4383`
 - Fríos: `0019 5019 6019 0619 8019 0919 0010 5619 0014 5919`
@@ -143,16 +143,16 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Medellín · vie 11 dic**
 
-- Combinador ATLAS: `8540 8580 8740 8570 8780 8940 8440 8590 8980 8480`
-- Calientes: `8292 8242 8992 8252 8892 8392 8942 8592 8192 8298`
-- Recientes: `0960 8960 8963 0963 5960 2960 8360 0360 0961 8961`
-- Fríos: `4116 4416 4616 7616 7116 3116 3616 7416 3416 4016`
+- Combinador ATLAS: `8580 6580 0580 8540 6540 0540 1580 9580 1540 8780`
+- Calientes: `8292 8252 8242 8892 8852 8392 8842 8352 8992 8298`
+- Recientes: `0380 0980 0780 6380 6980 0960 0940 0360 0340 0381`
+- Fríos: `3116 3616 4616 3416 4116 4416 3636 3136 3436 7616`
 - Del mayor anterior: `4684 4864 4468 4486 4648 4846 6448 6484 6844 8446`
 - Al azar (control): `8972 2546 1743 3193 1595 6751 8321 1229 8103 1199`
 
 **Risaralda · vie 11 dic**
 
-- Combinador ATLAS: `4588 4587 4488 4788 4988 4487 4787 4888 4987 4088`
+- Combinador ATLAS: `4588 4587 4488 4788 4487 4787 4988 4888 4088 4987`
 - Calientes: `4547 4587 4545 4047 4347 4247 4585 4087 4847 4447`
 - Recientes: `2482 4482 2462 2412 4462 4412 7482 1482 3482 2782`
 - Fríos: `5205 5207 5237 5297 5235 5295 5209 5275 5239 5277`
@@ -161,7 +161,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Santander · vie 11 dic**
 
-- Combinador ATLAS: `4541 4581 4571 4591 4531 4501 4551 4561 4543 4583`
+- Combinador ATLAS: `4581 4541 4571 4591 4551 4531 4501 4561 5581 5541`
 - Calientes: `4386 4396 4306 0386 4346 0396 0306 4486 0346 4406`
 - Recientes: `5995 5996 5999 5905 5906 5991 4996 4995 5992 5909`
 - Fríos: `6230 0230 9230 2230 6237 0210 0237 6210 9237 9210`
@@ -170,7 +170,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Boyacá · sáb 12 dic**
 
-- Combinador ATLAS: `4546 4586 4596 4746 4946 4576 4446 9546 4786 1546`
+- Combinador ATLAS: `4546 4586 4596 4746 4786 4946 1546 4446 9546 4576`
 - Calientes: `4896 4836 4846 3896 3836 5896 0896 4806 5836 0836`
 - Recientes: `6496 6491 6296 6446 1496 6498 6490 6796 6096 6497`
 - Fríos: `7172 7173 2172 7672 3172 7372 7972 5172 7572 7872`
@@ -179,7 +179,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 **Cauca · sáb 12 dic**
 
-- Combinador ATLAS: `4692 4792 4642 4742 4693 4793 4698 4694 4798 4794`
+- Combinador ATLAS: `4792 4692 4742 4642 4798 4698 4797 4697 4752 4652`
 - Calientes: `7953 7952 1953 1952 6952 6953 7973 7972 1972 1973`
 - Recientes: `9693 1693 7693 6693 9093 9793 1093 1793 1643 9653`
 - Fríos: `4388 4368 0368 3368 4369 4389 0388 3388 4308 0389`
@@ -197,7 +197,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 | Cundinamarca | 001–349 | 973 | 067 (7 veces; normal 7–10) | pareja, como el azar |
 | Huila | 001–179 | 431 | 158 (9 veces; normal 6–9) | pareja, como el azar |
 | Manizales | 001–399 | 814 | 352 (8 veces; normal 6–9) | pareja, como el azar |
-| Medellín | 001–499 | 659 | 028 (6 veces; normal 5–7) | pareja, como el azar |
+| Medellín | 001–499 | 702 | 011 (6 veces; normal 5–8) | pareja, como el azar |
 | Meta | 001–149 | 670 | 037 (10 veces; normal 9–13) | pareja, como el azar |
 | Quindío | 001–199 | 368 | 074 (6 veces; normal 5–8) | pareja, como el azar |
 | Risaralda | 001–299 | 478 | 006 (7 veces; normal 5–8) | pareja, como el azar |
@@ -207,7 +207,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 ## Aciertos de ATLAS (predicciones guardadas antes del sorteo)
 
-25 aciertos frente a 19,9 esperados por azar (probabilidad de tantos o más por suerte: 15 %).
+25 aciertos frente a 20,1 esperados por azar (probabilidad de tantos o más por suerte: 16 %).
 
 | Sorteo | Lotería | Número-serie | Premio | Método |
 |---|---|---|---|---|
@@ -238,7 +238,7 @@ _Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4
 
 ## Billete ATLAS (número y serie)
 
-91 billetes evaluados · completos: 0 (esperado 0,002) · solo número: 0 · solo serie: 11
+92 billetes evaluados · completos: 0 (esperado 0,002) · solo número: 0 · solo serie: 11
 
 ## Powerball (Estados Unidos)
 
@@ -256,7 +256,7 @@ Jugada calientes: 3 10 17 31 42 + 12
 |---|---|---|---|---|
 | vie 4 dic | Santander | 7629-260 | 0 | sin secos |
 | vie 4 dic | Risaralda | 7550-269 | 0 | sin secos |
-| vie 4 dic | Medellín | 4684-209 | 0 | sin secos |
+| vie 4 dic | Medellín | 4684-209 | 44 | completo |
 | jue 3 dic | Quindío | 7990-023 | 47 | completo |
 | jue 3 dic | Bogotá | 3752-184 | 70 | completo |
 | mié 2 dic | Valle | 0058-110 | 34 | completo |
@@ -277,6 +277,6 @@ Jugada calientes: 3 10 17 31 42 + 12
 - Descarga automática: ok · sorteos nuevos: 3
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
-- Sorteos sin secos (últimas 4 semanas): Medellín 4 dic, Risaralda 4 dic, Santander 4 dic
+- Sorteos sin secos (últimas 4 semanas): Risaralda 4 dic, Santander 4 dic
 
 El tablero completo está en `site/index.html` (o en GitHub Pages si lo activó).

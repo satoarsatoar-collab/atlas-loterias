@@ -1,13 +1,13 @@
 # ATLAS · Hay patrones en observación, ninguno validado
 
-_Actualizado vie 4 dic 2026 14:49 (Colombia) · último sorteo con datos: jue 3 dic 2026_
+_Actualizado sáb 5 dic 2026 09:25 (Colombia) · último sorteo con datos: vie 4 dic 2026_
 
 > **En observación.** Algún patrón superó E = 20 en datos nuevos. Con más de mil patrones vigilados esto ocurre por azar con frecuencia; solo cuenta si pasa la corrección e-BH.
 
 | Indicador | Valor |
 |---|---|
-| Premios guardados | 9.008 secos independientes · 1.481 mayores |
-| Seguimiento en datos nuevos | 48 días · 4.257 premios |
+| Premios guardados | 9.008 secos independientes · 1.484 mayores |
+| Seguimiento en datos nuevos | 49 días · 4.260 premios |
 | Patrones vigilados | 1.463 (validar uno exige E ≥ 14.620) |
 | Combinador principal | E = 0,63 (datos nuevos; se valida con E ≥ 20) |
 | Validados / en observación | 0 / 1 |
@@ -41,33 +41,6 @@ _Actualizado vie 4 dic 2026 14:49 (Colombia) · último sorteo con datos: jue 3 
 | Al azar (control) | 2 | 4,8 | 1 de 4,2 | 1 de 4,0 |
 | Series · combinador | 157 | 155,8 | 144 de 137,1 | 136 de 131,8 |
 | Series · al azar (control) | 159 | 155,8 | 123 de 137,1 | 119 de 131,8 |
-
-**Medellín · vie 4 dic**
-
-- Combinador ATLAS: `8583 8543 8573 8593 8783 8743 8773 8793 8483 8443`
-- Calientes: `8292 8242 8992 8252 8892 8392 8942 8592 8192 8298`
-- Recientes: `8963 8960 8983 8980 8968 8973 8970 8988 8962 8990`
-- Fríos: `7626 7616 7656 7026 7606 7016 7056 7636 7036 7006`
-- Del mayor anterior: `4898 8984 4889 4988 8489 8498 8849 8894 8948 9488`
-- Al azar (control): `2465 4106 2600 0040 8369 8767 3525 7606 0012 3174`
-
-**Risaralda · vie 4 dic**
-
-- Combinador ATLAS: `4586 4786 4486 4886 4086 4286 4686 4986 4581 4186`
-- Calientes: `4547 4587 4545 4047 4347 4247 4585 4087 4847 4447`
-- Recientes: `7082 3082 7882 7482 4082 1082 2082 3482 3882 7582`
-- Fríos: `5909 5901 5109 5301 5309 5101 5209 5201 5709 5701`
-- Del mayor anterior: `0803 3080 0038 0083 0308 0380 0830 3008 3800 8003`
-- Al azar (control): `2945 6856 1604 4448 6733 1078 8571 8386 8368 4765`
-
-**Santander · vie 4 dic**
-
-- Combinador ATLAS: `4546 4586 4548 4576 4596 4588 4578 4598 4536 4556`
-- Calientes: `4386 4396 4306 0386 4346 0396 0306 4486 0346 4406`
-- Recientes: `5901 5906 3901 4901 1901 5909 1906 3906 4906 5902`
-- Fríos: `9230 9250 9238 9237 6230 9240 9233 7230 9257 9258`
-- Del mayor anterior: `2688 8862 2868 2886 6288 6828 6882 8268 8286 8628`
-- Al azar (control): `7960 5874 1430 3214 5815 0271 2994 2724 2675 9917`
 
 **Boyacá · sáb 5 dic**
 
@@ -174,26 +147,44 @@ _Actualizado vie 4 dic 2026 14:49 (Colombia) · último sorteo con datos: jue 3 
 - Calientes: `8292 8242 8992 8252 8892 8392 8942 8592 8192 8298`
 - Recientes: `0960 8960 8963 0963 5960 2960 8360 0360 0961 8961`
 - Fríos: `4116 4416 4616 7616 7116 3116 3616 7416 3416 4016`
-- Del mayor anterior: `4898 8984 4889 4988 8489 8498 8849 8894 8948 9488`
+- Del mayor anterior: `4684 4864 4468 4486 4648 4846 6448 6484 6844 8446`
 - Al azar (control): `8972 2546 1743 3193 1595 6751 8321 1229 8103 1199`
 
 **Risaralda · vie 11 dic**
 
-- Combinador ATLAS: `4586 4581 4486 4786 4481 4781 4986 4886 4981 4881`
+- Combinador ATLAS: `4588 4587 4488 4788 4988 4487 4787 4888 4987 4088`
 - Calientes: `4547 4587 4545 4047 4347 4247 4585 4087 4847 4447`
 - Recientes: `2482 4482 2462 2412 4462 4412 7482 1482 3482 2782`
 - Fríos: `5205 5207 5237 5297 5235 5295 5209 5275 5239 5277`
-- Del mayor anterior: `0803 3080 0038 0083 0308 0380 0830 3008 3800 8003`
+- Del mayor anterior: `7550 0557 0575 0755 5057 5075 5507 5570 5705 5750`
 - Al azar (control): `7413 5695 8274 3113 4298 4944 5730 8549 4623 3047`
 
 **Santander · vie 11 dic**
 
-- Combinador ATLAS: `4541 4581 4571 4591 4531 4501 4551 4561 5541 4511`
+- Combinador ATLAS: `4541 4581 4571 4591 4531 4501 4551 4561 4543 4583`
 - Calientes: `4386 4396 4306 0386 4346 0396 0306 4486 0346 4406`
 - Recientes: `5995 5996 5999 5905 5906 5991 4996 4995 5992 5909`
 - Fríos: `6230 0230 9230 2230 6237 0210 0237 6210 9237 9210`
-- Del mayor anterior: `2688 8862 2868 2886 6288 6828 6882 8268 8286 8628`
+- Del mayor anterior: `7629 9267 2679 2697 2769 2796 2967 2976 6279 6297`
 - Al azar (control): `3540 0763 5054 5266 3869 1141 7472 0081 5444 4909`
+
+**Boyacá · sáb 12 dic**
+
+- Combinador ATLAS: `4546 4586 4596 4746 4946 4576 4446 9546 4786 1546`
+- Calientes: `4896 4836 4846 3896 3836 5896 0896 4806 5836 0836`
+- Recientes: `6496 6491 6296 6446 1496 6498 6490 6796 6096 6497`
+- Fríos: `7172 7173 2172 7672 3172 7372 7972 5172 7572 7872`
+- Del mayor anterior: `6299 9926 2699 2969 2996 6929 6992 9269 9296 9629`
+- Al azar (control): `7398 5933 3769 4877 1837 4985 4574 2988 0398 9022`
+
+**Cauca · sáb 12 dic**
+
+- Combinador ATLAS: `4692 4792 4642 4742 4693 4793 4698 4694 4798 4794`
+- Calientes: `7953 7952 1953 1952 6952 6953 7973 7972 1972 1973`
+- Recientes: `9693 1693 7693 6693 9093 9793 1093 1793 1643 9653`
+- Fríos: `4388 4368 0368 3368 4369 4389 0388 3388 4308 0389`
+- Del mayor anterior: `1238 8321 1283 1328 1382 1823 1832 2138 2183 2318`
+- Al azar (control): `8165 3994 8467 8630 2939 9743 7333 8533 4669 4863`
 
 ## Series
 
@@ -256,13 +247,16 @@ Jugada calientes: 21 23 28 61 64 + 14
 
 ## Mega Millions (Estados Unidos)
 
-949 sorteos analizados · uniformidad p = 0,484 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
+950 sorteos analizados · uniformidad p = 0,458 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
 Jugada calientes: 3 10 17 31 42 + 12
 
 ## Últimos sorteos
 
 | Fecha | Lotería | Premio mayor | Secos | Estado |
 |---|---|---|---|---|
+| vie 4 dic | Santander | 7629-260 | 0 | sin secos |
+| vie 4 dic | Risaralda | 7550-269 | 0 | sin secos |
+| vie 4 dic | Medellín | 4684-209 | 0 | sin secos |
 | jue 3 dic | Quindío | 7990-023 | 47 | completo |
 | jue 3 dic | Bogotá | 3752-184 | 70 | completo |
 | mié 2 dic | Valle | 0058-110 | 34 | completo |
@@ -277,13 +271,12 @@ Jugada calientes: 3 10 17 31 42 + 12
 | vie 27 nov | Santander | 2688-121 | 70 | completo |
 | vie 27 nov | Risaralda | 0803-218 | 32 | completo |
 | vie 27 nov | Medellín | 4898-332 | 44 | completo |
-| jue 26 nov | Quindío | 6579-072 | 56 | completo |
-| jue 26 nov | Bogotá | 9925-355 | 61 | completo |
 
 ## Datos
 
-- Descarga automática: ok · sorteos nuevos: 2
+- Descarga automática: ok · sorteos nuevos: 3
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
+- Sorteos sin secos (últimas 4 semanas): Medellín 4 dic, Risaralda 4 dic, Santander 4 dic
 
 El tablero completo está en `site/index.html` (o en GitHub Pages si lo activó).

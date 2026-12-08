@@ -1,13 +1,13 @@
 # ATLAS · Hay patrones en observación, ninguno validado
 
-_Actualizado lun 7 dic 2026 19:40 (Colombia) · último sorteo con datos: sáb 5 dic 2026_
+_Actualizado mar 8 dic 2026 11:46 (Colombia) · último sorteo con datos: lun 7 dic 2026_
 
 > **En observación.** Algún patrón superó E = 20 en datos nuevos. Con más de mil patrones vigilados esto ocurre por azar con frecuencia; solo cuenta si pasa la corrección e-BH.
 
 | Indicador | Valor |
 |---|---|
-| Premios guardados | 9.246 secos independientes · 1.486 mayores |
-| Seguimiento en datos nuevos | 50 días · 4.500 premios |
+| Premios guardados | 9.246 secos independientes · 1.488 mayores |
+| Seguimiento en datos nuevos | 52 días · 4.502 premios |
 | Patrones vigilados | 1.463 (validar uno exige E ≥ 14.620) |
 | Combinador principal | E = 0,61 (datos nuevos; se valida con E ≥ 20) |
 | Validados / en observación | 0 / 2 |
@@ -41,24 +41,6 @@ _Actualizado lun 7 dic 2026 19:40 (Colombia) · último sorteo con datos: sáb 5
 | Al azar (control) | 2 | 4,8 | 1 de 4,4 | 1 de 4,2 |
 | Series · combinador | 157 | 155,8 | 149 de 143,5 | 141 de 138,2 |
 | Series · al azar (control) | 159 | 155,8 | 129 de 143,5 | 125 de 138,2 |
-
-**Cundinamarca · lun 7 dic**
-
-- Combinador ATLAS: `4548 4848 4748 4542 4448 4948 4842 4742 4588 4248`
-- Calientes: `8739 2739 4739 8738 8839 8439 8749 2738 2839 8939`
-- Recientes: `4839 4939 4819 4838 4849 9839 4919 4830 4938 4818`
-- Fríos: `2195 2125 2395 3195 2105 1195 2295 2595 2192 2325`
-- Del mayor anterior: `4338 8334 3348 3384 3438 3483 3834 3843 4383 4833`
-- Al azar (control): `4920 5600 1833 5448 2246 5195 9125 0207 9394 2153`
-
-**Tolima · lun 7 dic**
-
-- Combinador ATLAS: `8171 8173 8179 8181 4171 9171 8172 8183 8189 4173`
-- Calientes: `9209 9109 9101 9204 9104 9201 8109 8209 9208 9108`
-- Recientes: `8109 8100 8509 8500 6109 2109 0109 8209 8189 8199`
-- Fríos: `3323 3023 3327 3343 3027 3043 3363 3347 3313 3333`
-- Del mayor anterior: `1253 3521 1235 1325 1352 1523 1532 2135 2153 2315`
-- Al azar (control): `3181 9937 8256 8321 3981 8648 4101 6140 0596 9502`
 
 **Cruz Roja · mié 9 dic**
 
@@ -170,21 +152,39 @@ _Actualizado lun 7 dic 2026 19:40 (Colombia) · último sorteo con datos: sáb 5
 
 **Cundinamarca · lun 14 dic**
 
-- Combinador ATLAS: `4548 4748 4848 4948 4448 4588 4788 4248 4888 4048`
+- Combinador ATLAS: `4541 4741 4841 4941 4441 4581 4781 4241 4881 4041`
 - Calientes: `8739 2739 4739 8738 8839 8439 8749 2738 2839 8939`
 - Recientes: `4839 4939 4819 4838 4849 9839 4919 4830 4938 4818`
 - Fríos: `2195 2125 2395 3195 2105 1195 2295 2595 2192 2325`
-- Del mayor anterior: `4338 8334 3348 3384 3438 3483 3834 3843 4383 4833`
+- Del mayor anterior: `6843 3486 3468 3648 3684 3846 3864 4368 4386 4638`
 - Al azar (control): `5516 4963 4701 2255 7120 5917 3361 2211 6106 4377`
 
 **Tolima · lun 14 dic**
 
-- Combinador ATLAS: `8181 8171 8189 8179 9181 8101 9171 9189 8109 9179`
+- Combinador ATLAS: `8188 8178 8181 8171 8189 8179 9188 8108 9178 9181`
 - Calientes: `9209 9109 9101 9204 9104 9201 8109 8209 9208 9108`
 - Recientes: `8109 8100 8509 8500 6109 2109 0109 8209 8189 8199`
 - Fríos: `3323 3023 3327 3343 3027 3043 3363 3347 3313 3333`
-- Del mayor anterior: `1253 3521 1235 1325 1352 1523 1532 2135 2153 2315`
+- Del mayor anterior: `8268 8628 2688 2868 2886 6288 6828 6882 8286 8682`
 - Al azar (control): `3092 1754 0642 1119 8682 1724 6891 1934 8438 6697`
+
+**Cruz Roja · mar 15 dic**
+
+- Combinador ATLAS: `1791 1591 1781 1771 1581 1796 6791 1491 1571 1596`
+- Calientes: `1273 1263 1573 1563 1275 1973 1265 1575 1963 7273`
+- Recientes: `6293 6893 6493 6290 6295 6890 6297 6292 6892 6895`
+- Fríos: `2634 2644 2604 2664 2144 2164 2134 2104 2614 2114`
+- Del mayor anterior: `3877 7783 3778 3787 7378 7387 7738 7837 7873 8377`
+- Al azar (control): `3964 2550 4560 4023 7499 6201 4106 7761 4326 1669`
+
+**Huila · mar 15 dic**
+
+- Combinador ATLAS: `4541 9541 4571 9571 4841 4741 9841 4549 9741 9549`
+- Calientes: `7548 7648 7948 7448 7578 6548 4548 7048 7148 5548`
+- Recientes: `9571 7571 9578 9573 7579 7578 7573 9579 0571 6571`
+- Fríos: `3024 3094 3994 3924 3092 3022 3324 3224 3294 3394`
+- Del mayor anterior: `2171 1712 1127 1172 1217 1271 1721 2117 2711 7112`
+- Al azar (control): `2269 2125 0668 3238 7512 3932 3689 1571 0994 4196`
 
 ## Series
 
@@ -242,8 +242,8 @@ _Actualizado lun 7 dic 2026 19:40 (Colombia) · último sorteo con datos: sáb 5
 
 ## Powerball (Estados Unidos)
 
-1442 sorteos analizados · uniformidad p = 0,147 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
-Jugada calientes: 21 28 36 61 64 + 14
+1443 sorteos analizados · uniformidad p = 0,139 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
+Jugada calientes: 21 28 32 61 64 + 14
 
 ## Mega Millions (Estados Unidos)
 
@@ -254,6 +254,8 @@ Jugada calientes: 3 10 17 31 42 + 12
 
 | Fecha | Lotería | Premio mayor | Secos | Estado |
 |---|---|---|---|---|
+| lun 7 dic | Tolima | 8268-186 | 0 | sin secos |
+| lun 7 dic | Cundinamarca | 6843-019 | 0 | sin secos |
 | sáb 5 dic | Cauca | 3281-106 | 53 | completo |
 | sáb 5 dic | Boyacá | 0558-257 | 59 | completo |
 | vie 4 dic | Santander | 7629-260 | 69 | completo |
@@ -271,8 +273,9 @@ Jugada calientes: 3 10 17 31 42 + 12
 
 ## Datos
 
-- Descarga automática: ok · sorteos nuevos: 0
+- Descarga automática: ok · sorteos nuevos: 2
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
+- Sorteos sin secos (últimas 4 semanas): Cundinamarca 7 dic, Tolima 7 dic
 
 El tablero completo está en `site/index.html` (o en GitHub Pages si lo activó).

@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-07T19:40:04-05:00",
- "hoy": "2026-12-07",
+ "generado": "2026-12-08T11:46:36-05:00",
+ "hoy": "2026-12-08",
  "inicio_prospectivo": "2026-10-17",
- "dias_prospectivos": 50,
- "premios_prospectivos": 4500,
+ "dias_prospectivos": 52,
+ "premios_prospectivos": 4502,
  "migrado_ahora": false,
  "datos": {
-  "generado": "2026-12-07T19:40:05-05:00",
-  "mayores": 1486,
-  "mayores_prospectivos": 100,
+  "generado": "2026-12-08T11:46:45-05:00",
+  "mayores": 1488,
+  "mayores_prospectivos": 102,
   "sorteos_con_secos": 208,
   "filas_secos": 10223,
   "secos_independientes": 9246,
@@ -32,41 +32,41 @@
    "mayor_serie_faltante": 2,
    "discrepancia_fuentes": 1
   },
-  "sorteos_sin_secos": 16,
-  "ultimo_dato": "2026-12-05"
+  "sorteos_sin_secos": 18,
+  "ultimo_dato": "2026-12-07"
  },
  "cobertura": [
   {
    "loteria": "Cundinamarca",
    "slug": "loteria-de-cundinamarca",
    "dia": "lun",
-   "sorteos_esperados": 16,
-   "con_mayor": 16,
+   "sorteos_esperados": 17,
+   "con_mayor": 17,
    "con_secos": 16,
-   "cobertura_secos_pct": 100.0,
+   "cobertura_secos_pct": 94.1,
    "filas_secos": 1065,
    "secos_independientes": 973,
    "excluidos": 92,
    "sorteos_con_cuantia": 1,
-   "mayores_historial": 103,
+   "mayores_historial": 104,
    "historial_desde": "2024-12-16",
-   "ultimo_dato": "2026-11-30"
+   "ultimo_dato": "2026-12-07"
   },
   {
    "loteria": "Tolima",
    "slug": "loteria-del-tolima",
    "dia": "lun",
-   "sorteos_esperados": 16,
-   "con_mayor": 16,
+   "sorteos_esperados": 17,
+   "con_mayor": 17,
    "con_secos": 10,
-   "cobertura_secos_pct": 62.5,
+   "cobertura_secos_pct": 58.8,
    "filas_secos": 418,
    "secos_independientes": 320,
    "excluidos": 98,
    "sorteos_con_cuantia": 1,
-   "mayores_historial": 104,
+   "mayores_historial": 105,
    "historial_desde": "2024-12-09",
-   "ultimo_dato": "2026-11-30"
+   "ultimo_dato": "2026-12-07"
   },
   {
    "loteria": "Cruz Roja",
@@ -261,7 +261,22 @@
    "ultimo_dato": "2026-12-05"
   }
  ],
- "faltantes_recientes": [],
+ "faltantes_recientes": [
+  {
+   "loteria": "Cundinamarca",
+   "slug": "loteria-de-cundinamarca",
+   "fecha_esperada": "2026-12-07",
+   "tiene_mayor": true,
+   "festivo": false
+  },
+  {
+   "loteria": "Tolima",
+   "slug": "loteria-del-tolima",
+   "fecha_esperada": "2026-12-07",
+   "tiene_mayor": true,
+   "festivo": false
+  }
+ ],
  "auditoria": {
   "mayor_dia_atipico": 74,
   "salto_numeracion": 8,
@@ -279,12 +294,15 @@
   "cuantias_completadas": 0
  },
  "descarga": {
-  "intentos": 0,
-  "sorteos_nuevos": 0,
-  "errores": [],
+  "intentos": 4,
+  "sorteos_nuevos": 2,
+  "errores": [
+   "Cundinamarca 2026-12-07: LoteríaYa publicó el premio mayor pero no la lista de secos (puede agregarla a mano)",
+   "Tolima 2026-12-07: LoteríaYa publicó el premio mayor pero no la lista de secos (puede agregarla a mano)"
+  ],
   "estado": "ok",
   "reporte": {
-   "filas_agregadas": 0,
+   "filas_agregadas": 2,
    "cuantias_completadas": 0,
    "sin_cambio": 0,
    "conflictos": [],
@@ -552,13 +570,13 @@
    "rasgo": "estructura (par, trío…)",
    "estrategia": "fria",
    "descripcion": "Estructura (par, trío…) de los premios mayores (todas las loterías): lo que menos ha salido últimamente 'está por salir'",
-   "premios_evaluados": 1486,
-   "log10E_total": -65.47600484336499,
-   "premios_prospectivos": 100,
-   "log10E_prosp": 0.8523813391467,
+   "premios_evaluados": 1488,
+   "log10E_total": -65.47769010514995,
+   "premios_prospectivos": 102,
+   "log10E_prosp": 0.8506960773617372,
    "max_log10E_prosp": 0.8639342442626408,
-   "ventaja_pct_total": -9.647934429567663,
-   "ventaja_pct_prosp": 1.9820677686398724,
+   "ventaja_pct_total": -9.635848294387406,
+   "ventaja_pct_prosp": 1.9389503993558543,
    "validado_eBH": false,
    "estado": "sin evidencia"
   },
@@ -1708,864 +1726,6 @@
   {
    "listas": {
     "combinador": [
-     "4548",
-     "4848",
-     "4748",
-     "4542",
-     "4448",
-     "4948",
-     "4842",
-     "4742",
-     "4588",
-     "4248"
-    ],
-    "calientes": [
-     "8739",
-     "2739",
-     "4739",
-     "8738",
-     "8839",
-     "8439",
-     "8749",
-     "2738",
-     "2839",
-     "8939"
-    ],
-    "recientes": [
-     "4839",
-     "4939",
-     "4819",
-     "4838",
-     "4849",
-     "9839",
-     "4919",
-     "4830",
-     "4938",
-     "4818"
-    ],
-    "frios": [
-     "2195",
-     "2125",
-     "2395",
-     "3195",
-     "2105",
-     "1195",
-     "2295",
-     "2595",
-     "2192",
-     "2325"
-    ],
-    "mayor_anterior": [
-     "4338",
-     "8334",
-     "3348",
-     "3384",
-     "3438",
-     "3483",
-     "3834",
-     "3843",
-     "4383",
-     "4833"
-    ],
-    "azar": [
-     "4920",
-     "5600",
-     "1833",
-     "5448",
-     "2246",
-     "5195",
-     "9125",
-     "0207",
-     "9394",
-     "2153"
-    ]
-   },
-   "q_posiciones": [
-    [
-     0.09972,
-     0.10008,
-     0.09941,
-     0.09987,
-     0.10076,
-     0.0998,
-     0.10005,
-     0.09992,
-     0.10012,
-     0.10026
-    ],
-    [
-     0.09997,
-     0.09993,
-     0.09999,
-     0.0999,
-     0.10002,
-     0.10009,
-     0.09996,
-     0.10006,
-     0.10007,
-     0.10002
-    ],
-    [
-     0.09991,
-     0.09992,
-     0.09945,
-     0.10013,
-     0.10034,
-     0.1001,
-     0.09996,
-     0.10006,
-     0.10025,
-     0.09988
-    ],
-    [
-     0.09788,
-     0.10102,
-     0.10189,
-     0.0997,
-     0.09975,
-     0.09881,
-     0.09999,
-     0.09953,
-     0.10194,
-     0.09948
-    ]
-   ],
-   "listas_series": {
-    "series_combinador": [
-     "052",
-     "066",
-     "016",
-     "024",
-     "049",
-     "056",
-     "063",
-     "078",
-     "087",
-     "088"
-    ],
-    "series_azar": [
-     "049",
-     "060",
-     "096",
-     "137",
-     "186",
-     "197",
-     "251",
-     "277",
-     "298",
-     "331"
-    ]
-   },
-   "series_en_juego": 350,
-   "series_posibles": 349,
-   "franja_serie": {
-    "desde": "280",
-    "hasta": "314",
-    "prob": 0.1003,
-    "azar": 0.1003
-   },
-   "loteria": "Cundinamarca",
-   "slug": "loteria-de-cundinamarca",
-   "fecha": "2026-12-07",
-   "tipo": "seco",
-   "top_numeros": [
-    "4548",
-    "4848",
-    "4748",
-    "4542",
-    "4448",
-    "4948",
-    "4842",
-    "4742",
-    "4588",
-    "4248"
-   ],
-   "prob_top_numeros": [
-    0.0001032,
-    0.0001031,
-    0.0001031,
-    0.0001031,
-    0.0001031,
-    0.0001031,
-    0.0001031,
-    0.0001031,
-    0.0001031,
-    0.0001031
-   ],
-   "ultima_cifra": [
-    {
-     "cifra": 8,
-     "prob": 0.1019
-    },
-    {
-     "cifra": 2,
-     "prob": 0.1019
-    },
-    {
-     "cifra": 1,
-     "prob": 0.101
-    }
-   ],
-   "terminaciones": [
-    {
-     "t2": "39",
-     "prob": 0.01
-    },
-    {
-     "t2": "31",
-     "prob": 0.01
-    },
-    {
-     "t2": "16",
-     "prob": 0.01
-    },
-    {
-     "t2": "13",
-     "prob": 0.01
-    },
-    {
-     "t2": "44",
-     "prob": 0.01
-    }
-   ],
-   "reglas_usadas": {
-    "d1": [
-     {
-      "regla": "azar",
-      "peso": 0.925
-     },
-     {
-      "regla": "seco|todas|d1|caliente",
-      "peso": 0.034
-     },
-     {
-      "regla": "seco|todas|d1|reciente",
-      "peso": 0.033
-     }
-    ],
-    "d2": [
-     {
-      "regla": "azar",
-      "peso": 0.981
-     },
-     {
-      "regla": "seco|todas|d2|caliente",
-      "peso": 0.011
-     },
-     {
-      "regla": "seco|todas|d2|reciente",
-      "peso": 0.006
-     }
-    ],
-    "d3": [
-     {
-      "regla": "azar",
-      "peso": 0.943
-     },
-     {
-      "regla": "seco|todas|d3|reciente",
-      "peso": 0.022
-     },
-     {
-      "regla": "seco|todas|d3|caliente",
-      "peso": 0.016
-     }
-    ],
-    "d4": [
-     {
-      "regla": "azar",
-      "peso": 0.575
-     },
-     {
-      "regla": "seco|todas|d4|reciente",
-      "peso": 0.199
-     },
-     {
-      "regla": "seco|todas|d4|markov",
-      "peso": 0.108
-     }
-    ],
-    "t2": [
-     {
-      "regla": "azar",
-      "peso": 0.977
-     },
-     {
-      "regla": "seco|loteria-de-cundinamarca|t2|reciente",
-      "peso": 0.019
-     },
-     {
-      "regla": "seco|loteria-de-cundinamarca|t2|caliente",
-      "peso": 0.002
-     }
-    ]
-   },
-   "billete": {
-    "numero": "4548",
-    "serie": "052",
-    "series_en_juego": 350
-   }
-  },
-  {
-   "loteria": "Cundinamarca",
-   "slug": "loteria-de-cundinamarca",
-   "fecha": "2026-12-07",
-   "tipo": "mayor",
-   "top_numeros": [
-    "5701",
-    "2701",
-    "4701",
-    "5401",
-    "5708"
-   ],
-   "prob_top_numeros": [
-    0.0001187,
-    0.0001184,
-    0.0001184,
-    0.000118,
-    0.000118
-   ],
-   "ultima_cifra": [
-    {
-     "cifra": 1,
-     "prob": 0.1044
-    },
-    {
-     "cifra": 8,
-     "prob": 0.1038
-    },
-    {
-     "cifra": 4,
-     "prob": 0.1021
-    }
-   ],
-   "terminaciones": [
-    {
-     "t2": "51",
-     "prob": 0.0108
-    },
-    {
-     "t2": "01",
-     "prob": 0.0105
-    },
-    {
-     "t2": "98",
-     "prob": 0.0105
-    },
-    {
-     "t2": "72",
-     "prob": 0.0104
-    },
-    {
-     "t2": "56",
-     "prob": 0.0104
-    }
-   ],
-   "reglas_usadas": {
-    "d1": [
-     {
-      "regla": "azar",
-      "peso": 0.699
-     },
-     {
-      "regla": "mayor|loteria-de-cundinamarca|d1|caliente",
-      "peso": 0.097
-     },
-     {
-      "regla": "mayor|loteria-de-cundinamarca|d1|reciente",
-      "peso": 0.096
-     }
-    ],
-    "d2": [
-     {
-      "regla": "azar",
-      "peso": 0.634
-     },
-     {
-      "regla": "mayor|loteria-de-cundinamarca|d2|caliente",
-      "peso": 0.135
-     },
-     {
-      "regla": "mayor|loteria-de-cundinamarca|d2|reciente",
-      "peso": 0.118
-     }
-    ],
-    "d3": [
-     {
-      "regla": "azar",
-      "peso": 0.526
-     },
-     {
-      "regla": "mayor|loteria-de-cundinamarca|d3|reciente",
-      "peso": 0.23
-     },
-     {
-      "regla": "mayor|loteria-de-cundinamarca|d3|caliente",
-      "peso": 0.181
-     }
-    ],
-    "d4": [
-     {
-      "regla": "azar",
-      "peso": 0.591
-     },
-     {
-      "regla": "mayor|todas|d4|caliente",
-      "peso": 0.153
-     },
-     {
-      "regla": "mayor|todas|d4|reciente",
-      "peso": 0.116
-     }
-    ],
-    "t2": [
-     {
-      "regla": "azar",
-      "peso": 0.585
-     },
-     {
-      "regla": "mayor|todas|t2|caliente",
-      "peso": 0.145
-     },
-     {
-      "regla": "mayor|loteria-de-cundinamarca|t2|reciente",
-      "peso": 0.103
-     }
-    ]
-   }
-  },
-  {
-   "listas": {
-    "combinador": [
-     "8171",
-     "8173",
-     "8179",
-     "8181",
-     "4171",
-     "9171",
-     "8172",
-     "8183",
-     "8189",
-     "4173"
-    ],
-    "calientes": [
-     "9209",
-     "9109",
-     "9101",
-     "9204",
-     "9104",
-     "9201",
-     "8109",
-     "8209",
-     "9208",
-     "9108"
-    ],
-    "recientes": [
-     "8109",
-     "8100",
-     "8509",
-     "8500",
-     "6109",
-     "2109",
-     "0109",
-     "8209",
-     "8189",
-     "8199"
-    ],
-    "frios": [
-     "3323",
-     "3023",
-     "3327",
-     "3343",
-     "3027",
-     "3043",
-     "3363",
-     "3347",
-     "3313",
-     "3333"
-    ],
-    "mayor_anterior": [
-     "1253",
-     "3521",
-     "1235",
-     "1325",
-     "1352",
-     "1523",
-     "1532",
-     "2135",
-     "2153",
-     "2315"
-    ],
-    "azar": [
-     "3181",
-     "9937",
-     "8256",
-     "8321",
-     "3981",
-     "8648",
-     "4101",
-     "6140",
-     "0596",
-     "9502"
-    ]
-   },
-   "q_posiciones": [
-    [
-     0.0999,
-     0.09945,
-     0.09958,
-     0.09864,
-     0.10106,
-     0.09917,
-     0.10046,
-     0.09929,
-     0.10138,
-     0.10106
-    ],
-    [
-     0.08996,
-     0.11757,
-     0.10377,
-     0.08685,
-     0.10118,
-     0.1126,
-     0.09821,
-     0.10133,
-     0.09573,
-     0.09281
-    ],
-    [
-     0.10133,
-     0.09831,
-     0.09709,
-     0.09983,
-     0.10006,
-     0.09903,
-     0.09971,
-     0.10219,
-     0.10196,
-     0.10048
-    ],
-    [
-     0.09987,
-     0.10058,
-     0.1002,
-     0.1004,
-     0.09976,
-     0.09942,
-     0.10004,
-     0.09932,
-     0.10004,
-     0.10038
-    ]
-   ],
-   "listas_series": {
-    "series_combinador": [
-     "058",
-     "150",
-     "228",
-     "020",
-     "070",
-     "132",
-     "208",
-     "267",
-     "108",
-     "114"
-    ],
-    "series_azar": [
-     "034",
-     "062",
-     "069",
-     "076",
-     "121",
-     "156",
-     "158",
-     "166",
-     "223",
-     "251"
-    ]
-   },
-   "series_en_juego": 280,
-   "series_posibles": 279,
-   "franja_serie": {
-    "desde": "140",
-    "hasta": "167",
-    "prob": 0.1016,
-    "azar": 0.1004
-   },
-   "loteria": "Tolima",
-   "slug": "loteria-del-tolima",
-   "fecha": "2026-12-07",
-   "tipo": "seco",
-   "top_numeros": [
-    "8171",
-    "8173",
-    "8179",
-    "8181",
-    "4171",
-    "9171",
-    "8172",
-    "8183",
-    "8189",
-    "4173"
-   ],
-   "prob_top_numeros": [
-    0.0001225,
-    0.0001223,
-    0.0001223,
-    0.0001222,
-    0.0001221,
-    0.0001221,
-    0.000122,
-    0.000122,
-    0.000122,
-    0.0001219
-   ],
-   "ultima_cifra": [
-    {
-     "cifra": 1,
-     "prob": 0.1006
-    },
-    {
-     "cifra": 3,
-     "prob": 0.1004
-    },
-    {
-     "cifra": 9,
-     "prob": 0.1004
-    }
-   ],
-   "terminaciones": [
-    {
-     "t2": "09",
-     "prob": 0.0112
-    },
-    {
-     "t2": "15",
-     "prob": 0.011
-    },
-    {
-     "t2": "56",
-     "prob": 0.011
-    },
-    {
-     "t2": "00",
-     "prob": 0.011
-    },
-    {
-     "t2": "39",
-     "prob": 0.011
-    }
-   ],
-   "reglas_usadas": {
-    "d1": [
-     {
-      "regla": "azar",
-      "peso": 0.811
-     },
-     {
-      "regla": "seco|todas|d1|caliente",
-      "peso": 0.063
-     },
-     {
-      "regla": "seco|loteria-del-tolima|d1|reciente",
-      "peso": 0.047
-     }
-    ],
-    "d2": [
-     {
-      "regla": "seco|loteria-del-tolima|d2|reciente",
-      "peso": 0.821
-     },
-     {
-      "regla": "azar",
-      "peso": 0.124
-     },
-     {
-      "regla": "seco|todas|d2|reciente",
-      "peso": 0.03
-     }
-    ],
-    "d3": [
-     {
-      "regla": "azar",
-      "peso": 0.671
-     },
-     {
-      "regla": "seco|todas|d3|caliente",
-      "peso": 0.132
-     },
-     {
-      "regla": "seco|todas|d3|reciente",
-      "peso": 0.115
-     }
-    ],
-    "d4": [
-     {
-      "regla": "azar",
-      "peso": 0.841
-     },
-     {
-      "regla": "seco|todas|d4|caliente",
-      "peso": 0.061
-     },
-     {
-      "regla": "seco|todas|d4|reciente",
-      "peso": 0.039
-     }
-    ],
-    "t2": [
-     {
-      "regla": "azar",
-      "peso": 0.489
-     },
-     {
-      "regla": "seco|todas|t2|arrastre_seco",
-      "peso": 0.125
-     },
-     {
-      "regla": "seco|loteria-del-tolima|t2|arrastre_seco",
-      "peso": 0.125
-     }
-    ]
-   },
-   "billete": {
-    "numero": "8171",
-    "serie": "058",
-    "series_en_juego": 280
-   }
-  },
-  {
-   "loteria": "Tolima",
-   "slug": "loteria-del-tolima",
-   "fecha": "2026-12-07",
-   "tipo": "mayor",
-   "top_numeros": [
-    "3198",
-    "1198",
-    "0198",
-    "3191",
-    "1191"
-   ],
-   "prob_top_numeros": [
-    0.0001427,
-    0.0001427,
-    0.0001426,
-    0.000142,
-    0.000142
-   ],
-   "ultima_cifra": [
-    {
-     "cifra": 8,
-     "prob": 0.1065
-    },
-    {
-     "cifra": 1,
-     "prob": 0.1059
-    },
-    {
-     "cifra": 4,
-     "prob": 0.1012
-    }
-   ],
-   "terminaciones": [
-    {
-     "t2": "08",
-     "prob": 0.0104
-    },
-    {
-     "t2": "51",
-     "prob": 0.0104
-    },
-    {
-     "t2": "91",
-     "prob": 0.0104
-    },
-    {
-     "t2": "84",
-     "prob": 0.0103
-    },
-    {
-     "t2": "98",
-     "prob": 0.0103
-    }
-   ],
-   "reglas_usadas": {
-    "d1": [
-     {
-      "regla": "azar",
-      "peso": 0.633
-     },
-     {
-      "regla": "mayor|loteria-del-tolima|d1|reciente",
-      "peso": 0.103
-     },
-     {
-      "regla": "mayor|todas|d1|caliente",
-      "peso": 0.094
-     }
-    ],
-    "d2": [
-     {
-      "regla": "mayor|loteria-del-tolima|d2|fria",
-      "peso": 0.471
-     },
-     {
-      "regla": "azar",
-      "peso": 0.381
-     },
-     {
-      "regla": "mayor|todas|d2|caliente",
-      "peso": 0.058
-     }
-    ],
-    "d3": [
-     {
-      "regla": "azar",
-      "peso": 0.697
-     },
-     {
-      "regla": "mayor|todas|d3|reciente",
-      "peso": 0.108
-     },
-     {
-      "regla": "mayor|loteria-del-tolima|d3|reciente",
-      "peso": 0.075
-     }
-    ],
-    "d4": [
-     {
-      "regla": "azar",
-      "peso": 0.5
-     },
-     {
-      "regla": "mayor|loteria-del-tolima|d4|reciente",
-      "peso": 0.129
-     },
-     {
-      "regla": "mayor|todas|d4|caliente",
-      "peso": 0.103
-     }
-    ],
-    "t2": [
-     {
-      "regla": "azar",
-      "peso": 0.658
-     },
-     {
-      "regla": "mayor|todas|t2|reciente",
-      "peso": 0.138
-     },
-     {
-      "regla": "mayor|loteria-del-tolima|t2|caliente",
-      "peso": 0.088
-     }
-    ]
-   }
-  },
-  {
-   "listas": {
-    "combinador": [
      "1581",
      "1571",
      "1591",
@@ -2877,24 +2037,24 @@
     "0604"
    ],
    "prob_top_numeros": [
-    0.0001242,
-    0.0001235,
-    0.0001225,
-    0.0001225,
-    0.0001224
+    0.000124,
+    0.0001233,
+    0.0001223,
+    0.0001222,
+    0.0001219
    ],
    "ultima_cifra": [
     {
      "cifra": 8,
-     "prob": 0.1045
+     "prob": 0.1047
     },
     {
      "cifra": 4,
-     "prob": 0.103
+     "prob": 0.1029
     },
     {
      "cifra": 1,
-     "prob": 0.103
+     "prob": 0.1027
     }
    ],
    "terminaciones": [
@@ -3306,16 +2466,16 @@
     "0721"
    ],
    "prob_top_numeros": [
-    0.0001104,
-    0.0001104,
-    0.0001104,
-    0.0001104,
-    0.0001104
+    0.0001097,
+    0.0001097,
+    0.0001097,
+    0.0001097,
+    0.0001096
    ],
    "ultima_cifra": [
     {
      "cifra": 1,
-     "prob": 0.1046
+     "prob": 0.1041
     },
     {
      "cifra": 9,
@@ -3728,27 +2888,27 @@
    "fecha": "2026-12-09",
    "tipo": "mayor",
    "top_numeros": [
-    "8801",
-    "8871",
-    "8881",
     "8808",
-    "2801"
+    "8801",
+    "8806",
+    "8878",
+    "8871"
    ],
    "prob_top_numeros": [
-    0.000136,
-    0.000135,
-    0.0001335,
-    0.0001314,
-    0.0001311
+    0.0001302,
+    0.0001301,
+    0.0001294,
+    0.0001293,
+    0.0001292
    ],
    "ultima_cifra": [
     {
-     "cifra": 1,
-     "prob": 0.1092
-    },
-    {
      "cifra": 8,
      "prob": 0.1055
+    },
+    {
+     "cifra": 1,
+     "prob": 0.1054
     },
     {
      "cifra": 6,
@@ -4158,30 +3318,30 @@
    "tipo": "mayor",
    "top_numeros": [
     "9708",
-    "9702",
     "9798",
-    "9792",
-    "9738"
+    "9702",
+    "9738",
+    "0708"
    ],
    "prob_top_numeros": [
-    0.0001215,
-    0.0001213,
-    0.0001208,
-    0.0001206,
-    0.0001203
+    0.0001218,
+    0.000121,
+    0.000121,
+    0.0001205,
+    0.0001204
    ],
    "ultima_cifra": [
     {
      "cifra": 8,
-     "prob": 0.1077
+     "prob": 0.1081
     },
     {
      "cifra": 2,
-     "prob": 0.1075
+     "prob": 0.1074
     },
     {
      "cifra": 1,
-     "prob": 0.1043
+     "prob": 0.1042
     }
    ],
    "terminaciones": [
@@ -4203,7 +3363,7 @@
     },
     {
      "t2": "98",
-     "prob": 0.0106
+     "prob": 0.0105
     }
    ],
    "reglas_usadas": {
@@ -4586,18 +3746,18 @@
    "fecha": "2026-12-09",
    "tipo": "mayor",
    "top_numeros": [
+    "4678",
     "6678",
-    "6378",
-    "6178",
-    "6671",
-    "6778"
+    "4378",
+    "4178",
+    "6378"
    ],
    "prob_top_numeros": [
-    0.0001272,
-    0.0001268,
-    0.0001268,
-    0.0001265,
-    0.0001265
+    0.0001253,
+    0.0001252,
+    0.0001249,
+    0.0001249,
+    0.0001248
    ],
    "ultima_cifra": [
     {
@@ -4605,12 +3765,12 @@
      "prob": 0.1038
     },
     {
-     "cifra": 1,
-     "prob": 0.1033
+     "cifra": 4,
+     "prob": 0.1013
     },
     {
-     "cifra": 4,
-     "prob": 0.1014
+     "cifra": 9,
+     "prob": 0.1013
     }
    ],
    "terminaciones": [
@@ -5015,31 +4175,31 @@
    "fecha": "2026-12-10",
    "tipo": "mayor",
    "top_numeros": [
+    "9963",
+    "9968",
     "9961",
-    "9911",
-    "9901",
-    "0961",
-    "9861"
+    "9913",
+    "9903"
    ],
    "prob_top_numeros": [
-    0.0001184,
-    0.000117,
-    0.0001168,
-    0.0001166,
-    0.0001165
+    0.0001146,
+    0.0001143,
+    0.0001141,
+    0.000113,
+    0.0001129
    ],
    "ultima_cifra": [
     {
-     "cifra": 1,
-     "prob": 0.1066
+     "cifra": 3,
+     "prob": 0.1029
     },
     {
      "cifra": 8,
-     "prob": 0.1026
+     "prob": 0.1027
     },
     {
-     "cifra": 7,
-     "prob": 0.1005
+     "cifra": 1,
+     "prob": 0.1025
     }
    ],
    "terminaciones": [
@@ -5460,15 +4620,15 @@
    "ultima_cifra": [
     {
      "cifra": 0,
-     "prob": 0.1095
+     "prob": 0.1096
     },
     {
      "cifra": 7,
-     "prob": 0.1074
+     "prob": 0.1076
     },
     {
      "cifra": 9,
-     "prob": 0.1065
+     "prob": 0.1066
     }
    ],
    "terminaciones": [
@@ -5876,28 +5036,28 @@
     "7094",
     "7004",
     "7034",
-    "7091",
-    "7098"
+    "7098",
+    "7091"
    ],
    "prob_top_numeros": [
     0.0001234,
     0.0001225,
     0.0001223,
     0.000121,
-    0.0001207
+    0.0001209
    ],
    "ultima_cifra": [
     {
      "cifra": 4,
-     "prob": 0.1047
-    },
-    {
-     "cifra": 1,
-     "prob": 0.1027
+     "prob": 0.1046
     },
     {
      "cifra": 8,
-     "prob": 0.1024
+     "prob": 0.1026
+    },
+    {
+     "cifra": 1,
+     "prob": 0.1025
     }
    ],
    "terminaciones": [
@@ -6303,22 +5463,22 @@
    "tipo": "mayor",
    "top_numeros": [
     "0731",
-    "0631",
     "8731",
-    "0531",
-    "0131"
+    "0631",
+    "8631",
+    "0531"
    ],
    "prob_top_numeros": [
-    0.0001135,
     0.0001132,
+    0.000113,
     0.0001128,
-    0.0001128,
-    0.0001128
+    0.0001126,
+    0.0001124
    ],
    "ultima_cifra": [
     {
      "cifra": 1,
-     "prob": 0.1034
+     "prob": 0.1032
     },
     {
      "cifra": 4,
@@ -6326,7 +5486,7 @@
     },
     {
      "cifra": 8,
-     "prob": 0.101
+     "prob": 0.1011
     }
    ],
    "terminaciones": [
@@ -6738,11 +5898,11 @@
     "0199"
    ],
    "prob_top_numeros": [
-    0.0001267,
-    0.0001256,
-    0.0001239,
-    0.0001229,
-    0.0001227
+    0.0001266,
+    0.0001254,
+    0.0001237,
+    0.0001228,
+    0.0001226
    ],
    "ultima_cifra": [
     {
@@ -7167,24 +6327,24 @@
     "7788"
    ],
    "prob_top_numeros": [
+    0.0001144,
+    0.0001144,
     0.0001143,
-    0.0001143,
-    0.0001142,
-    0.0001139,
-    0.0001139
+    0.000114,
+    0.000114
    ],
    "ultima_cifra": [
     {
      "cifra": 8,
-     "prob": 0.1086
+     "prob": 0.1089
     },
     {
      "cifra": 4,
-     "prob": 0.1051
+     "prob": 0.105
     },
     {
      "cifra": 1,
-     "prob": 0.1017
+     "prob": 0.1006
     }
    ],
    "terminaciones": [
@@ -7205,7 +6365,7 @@
      "prob": 0.0102
     },
     {
-     "t2": "94",
+     "t2": "43",
      "prob": 0.0102
     }
    ],
@@ -7589,18 +6749,18 @@
    "fecha": "2026-12-12",
    "tipo": "mayor",
    "top_numeros": [
+    "4508",
     "6508",
+    "4558",
     "6558",
-    "6598",
-    "6408",
-    "6501"
+    "4598"
    ],
    "prob_top_numeros": [
-    0.0001641,
-    0.0001635,
-    0.0001632,
-    0.0001626,
-    0.0001622
+    0.0001582,
+    0.0001581,
+    0.0001576,
+    0.0001576,
+    0.0001573
    ],
    "ultima_cifra": [
     {
@@ -7609,7 +6769,7 @@
     },
     {
      "cifra": 1,
-     "prob": 0.104
+     "prob": 0.1029
     },
     {
      "cifra": 6,
@@ -7714,16 +6874,16 @@
   {
    "listas": {
     "combinador": [
-     "4548",
-     "4748",
-     "4848",
-     "4948",
-     "4448",
-     "4588",
-     "4788",
-     "4248",
-     "4888",
-     "4048"
+     "4541",
+     "4741",
+     "4841",
+     "4941",
+     "4441",
+     "4581",
+     "4781",
+     "4241",
+     "4881",
+     "4041"
     ],
     "calientes": [
      "8739",
@@ -7762,16 +6922,16 @@
      "2325"
     ],
     "mayor_anterior": [
-     "4338",
-     "8334",
-     "3348",
-     "3384",
-     "3438",
-     "3483",
-     "3834",
-     "3843",
-     "4383",
-     "4833"
+     "6843",
+     "3486",
+     "3468",
+     "3648",
+     "3684",
+     "3846",
+     "3864",
+     "4368",
+     "4386",
+     "4638"
     ],
     "azar": [
      "5516",
@@ -7824,16 +6984,16 @@
      0.09993
     ],
     [
-     0.09766,
-     0.1015,
-     0.10152,
-     0.09962,
-     0.09958,
+     0.09726,
+     0.10433,
+     0.09978,
+     0.10111,
      0.09927,
-     0.09929,
-     0.09905,
-     0.10182,
-     0.10067
+     0.09655,
+     0.10226,
+     0.09712,
+     0.09987,
+     0.10247
     ]
    ],
    "listas_series": {
@@ -7875,41 +7035,41 @@
    "fecha": "2026-12-14",
    "tipo": "seco",
    "top_numeros": [
-    "4548",
-    "4748",
-    "4848",
-    "4948",
-    "4448",
-    "4588",
-    "4788",
-    "4248",
-    "4888",
-    "4048"
+    "4541",
+    "4741",
+    "4841",
+    "4941",
+    "4441",
+    "4581",
+    "4781",
+    "4241",
+    "4881",
+    "4041"
    ],
    "prob_top_numeros": [
-    0.000103,
-    0.000103,
-    0.000103,
-    0.000103,
-    0.000103,
-    0.000103,
-    0.0001029,
-    0.0001029,
-    0.0001029,
-    0.0001029
+    0.0001056,
+    0.0001056,
+    0.0001056,
+    0.0001055,
+    0.0001055,
+    0.0001055,
+    0.0001055,
+    0.0001055,
+    0.0001055,
+    0.0001055
    ],
    "ultima_cifra": [
     {
-     "cifra": 8,
-     "prob": 0.1018
-    },
-    {
-     "cifra": 2,
-     "prob": 0.1015
-    },
-    {
      "cifra": 1,
-     "prob": 0.1015
+     "prob": 0.1043
+    },
+    {
+     "cifra": 9,
+     "prob": 0.1025
+    },
+    {
+     "cifra": 6,
+     "prob": 0.1023
     }
    ],
    "terminaciones": [
@@ -8007,7 +7167,7 @@
     ]
    },
    "billete": {
-    "numero": "4548",
+    "numero": "4541",
     "serie": "052",
     "series_en_juego": 350
    }
@@ -8018,31 +7178,31 @@
    "fecha": "2026-12-14",
    "tipo": "mayor",
    "top_numeros": [
-    "5401",
-    "5701",
     "4401",
     "4701",
-    "2401"
+    "5401",
+    "5701",
+    "4408"
    ],
    "prob_top_numeros": [
-    0.0001184,
-    0.0001184,
-    0.0001184,
-    0.0001184,
-    0.0001177
+    0.0001181,
+    0.000118,
+    0.0001179,
+    0.0001179,
+    0.0001174
    ],
    "ultima_cifra": [
     {
      "cifra": 1,
-     "prob": 0.1045
+     "prob": 0.1051
     },
     {
      "cifra": 8,
-     "prob": 0.1037
+     "prob": 0.1046
     },
     {
      "cifra": 4,
-     "prob": 0.1025
+     "prob": 0.1023
     }
    ],
    "terminaciones": [
@@ -8052,7 +7212,7 @@
     },
     {
      "t2": "01",
-     "prob": 0.0106
+     "prob": 0.0105
     },
     {
      "t2": "98",
@@ -8060,7 +7220,7 @@
     },
     {
      "t2": "72",
-     "prob": 0.0105
+     "prob": 0.0104
     },
     {
      "t2": "56",
@@ -8071,71 +7231,71 @@
     "d1": [
      {
       "regla": "azar",
-      "peso": 0.699
+      "peso": 0.717
      },
      {
       "regla": "mayor|loteria-de-cundinamarca|d1|caliente",
-      "peso": 0.097
+      "peso": 0.095
      },
      {
       "regla": "mayor|loteria-de-cundinamarca|d1|reciente",
-      "peso": 0.096
+      "peso": 0.091
      }
     ],
     "d2": [
      {
       "regla": "azar",
-      "peso": 0.634
+      "peso": 0.661
      },
      {
       "regla": "mayor|loteria-de-cundinamarca|d2|caliente",
-      "peso": 0.135
+      "peso": 0.116
      },
      {
       "regla": "mayor|loteria-de-cundinamarca|d2|reciente",
-      "peso": 0.118
+      "peso": 0.115
      }
     ],
     "d3": [
      {
       "regla": "azar",
-      "peso": 0.526
+      "peso": 0.532
      },
      {
       "regla": "mayor|loteria-de-cundinamarca|d3|reciente",
-      "peso": 0.23
+      "peso": 0.216
      },
      {
       "regla": "mayor|loteria-de-cundinamarca|d3|caliente",
-      "peso": 0.181
+      "peso": 0.187
      }
     ],
     "d4": [
      {
       "regla": "azar",
-      "peso": 0.591
+      "peso": 0.59
      },
      {
       "regla": "mayor|todas|d4|caliente",
-      "peso": 0.153
+      "peso": 0.145
      },
      {
       "regla": "mayor|todas|d4|reciente",
-      "peso": 0.116
+      "peso": 0.117
      }
     ],
     "t2": [
      {
       "regla": "azar",
-      "peso": 0.585
+      "peso": 0.588
      },
      {
       "regla": "mayor|todas|t2|caliente",
-      "peso": 0.145
+      "peso": 0.142
      },
      {
       "regla": "mayor|loteria-de-cundinamarca|t2|reciente",
-      "peso": 0.103
+      "peso": 0.102
      }
     ]
    }
@@ -8143,16 +7303,16 @@
   {
    "listas": {
     "combinador": [
+     "8188",
+     "8178",
      "8181",
      "8171",
      "8189",
      "8179",
-     "9181",
-     "8101",
-     "9171",
-     "9189",
-     "8109",
-     "9179"
+     "9188",
+     "8108",
+     "9178",
+     "9181"
     ],
     "calientes": [
      "9209",
@@ -8191,16 +7351,16 @@
      "3333"
     ],
     "mayor_anterior": [
-     "1253",
-     "3521",
-     "1235",
-     "1325",
-     "1352",
-     "1523",
-     "1532",
-     "2135",
-     "2153",
-     "2315"
+     "8268",
+     "8628",
+     "2688",
+     "2868",
+     "2886",
+     "6288",
+     "6828",
+     "6882",
+     "8286",
+     "8682"
     ],
     "azar": [
      "3092",
@@ -8253,16 +7413,16 @@
      0.10073
     ],
     [
-     0.09983,
-     0.10068,
-     0.10012,
-     0.10039,
+     0.0998,
+     0.10072,
+     0.10036,
+     0.09956,
+     0.09994,
+     0.09941,
      0.09973,
-     0.09951,
-     0.0999,
-     0.09923,
-     0.10001,
-     0.10061
+     0.099,
+     0.10079,
+     0.10069
     ]
    ],
    "listas_series": {
@@ -8304,41 +7464,41 @@
    "fecha": "2026-12-14",
    "tipo": "seco",
    "top_numeros": [
+    "8188",
+    "8178",
     "8181",
     "8171",
     "8189",
     "8179",
-    "9181",
-    "8101",
-    "9171",
-    "9189",
-    "8109",
-    "9179"
+    "9188",
+    "8108",
+    "9178",
+    "9181"
    ],
    "prob_top_numeros": [
+    0.0001223,
+    0.0001223,
+    0.0001222,
+    0.0001222,
+    0.0001222,
     0.0001221,
     0.0001221,
     0.0001221,
     0.000122,
-    0.0001219,
-    0.0001219,
-    0.0001219,
-    0.0001218,
-    0.0001218,
-    0.0001218
+    0.000122
    ],
    "ultima_cifra": [
+    {
+     "cifra": 8,
+     "prob": 0.1008
+    },
     {
      "cifra": 1,
      "prob": 0.1007
     },
     {
      "cifra": 9,
-     "prob": 0.1006
-    },
-    {
-     "cifra": 3,
-     "prob": 0.1004
+     "prob": 0.1007
     }
    ],
    "terminaciones": [
@@ -8436,7 +7596,7 @@
     ]
    },
    "billete": {
-    "numero": "8181",
+    "numero": "8188",
     "serie": "058",
     "series_en_juego": 280
    }
@@ -8447,31 +7607,31 @@
    "fecha": "2026-12-14",
    "tipo": "mayor",
    "top_numeros": [
-    "1198",
+    "8198",
     "0198",
-    "1191",
-    "0191",
+    "1198",
+    "8108",
     "3198"
    ],
    "prob_top_numeros": [
-    0.0001417,
-    0.0001415,
-    0.0001412,
-    0.000141,
-    0.000141
+    0.0001394,
+    0.0001389,
+    0.0001388,
+    0.0001382,
+    0.0001382
    ],
    "ultima_cifra": [
     {
      "cifra": 8,
-     "prob": 0.1065
+     "prob": 0.1082
     },
     {
      "cifra": 1,
-     "prob": 0.1061
+     "prob": 0.105
     },
     {
      "cifra": 4,
-     "prob": 0.1015
+     "prob": 0.1014
     }
    ],
    "terminaciones": [
@@ -8480,12 +7640,12 @@
      "prob": 0.0104
     },
     {
-     "t2": "51",
+     "t2": "91",
      "prob": 0.0104
     },
     {
-     "t2": "91",
-     "prob": 0.0104
+     "t2": "51",
+     "prob": 0.0103
     },
     {
      "t2": "84",
@@ -8500,71 +7660,929 @@
     "d1": [
      {
       "regla": "azar",
-      "peso": 0.633
+      "peso": 0.629
+     },
+     {
+      "regla": "mayor|todas|d1|reciente",
+      "peso": 0.102
      },
      {
       "regla": "mayor|loteria-del-tolima|d1|reciente",
-      "peso": 0.103
-     },
-     {
-      "regla": "mayor|todas|d1|caliente",
-      "peso": 0.094
+      "peso": 0.1
      }
     ],
     "d2": [
      {
-      "regla": "mayor|loteria-del-tolima|d2|fria",
-      "peso": 0.471
-     },
-     {
       "regla": "azar",
-      "peso": 0.381
+      "peso": 0.438
      },
      {
-      "regla": "mayor|todas|d2|caliente",
-      "peso": 0.058
+      "regla": "mayor|loteria-del-tolima|d2|fria",
+      "peso": 0.395
+     },
+     {
+      "regla": "mayor|todas|d2|reciente",
+      "peso": 0.062
      }
     ],
     "d3": [
      {
       "regla": "azar",
-      "peso": 0.697
+      "peso": 0.71
      },
      {
       "regla": "mayor|todas|d3|reciente",
-      "peso": 0.108
+      "peso": 0.107
      },
      {
       "regla": "mayor|loteria-del-tolima|d3|reciente",
-      "peso": 0.075
+      "peso": 0.071
      }
     ],
     "d4": [
      {
       "regla": "azar",
-      "peso": 0.5
+      "peso": 0.47
      },
      {
       "regla": "mayor|loteria-del-tolima|d4|reciente",
-      "peso": 0.129
+      "peso": 0.134
      },
      {
-      "regla": "mayor|todas|d4|caliente",
-      "peso": 0.103
+      "regla": "mayor|todas|d4|reciente",
+      "peso": 0.11
      }
     ],
     "t2": [
      {
       "regla": "azar",
-      "peso": 0.658
+      "peso": 0.667
      },
      {
       "regla": "mayor|todas|t2|reciente",
-      "peso": 0.138
+      "peso": 0.137
      },
      {
       "regla": "mayor|loteria-del-tolima|t2|caliente",
-      "peso": 0.088
+      "peso": 0.085
+     }
+    ]
+   }
+  },
+  {
+   "listas": {
+    "combinador": [
+     "1791",
+     "1591",
+     "1781",
+     "1771",
+     "1581",
+     "1796",
+     "6791",
+     "1491",
+     "1571",
+     "1596"
+    ],
+    "calientes": [
+     "1273",
+     "1263",
+     "1573",
+     "1563",
+     "1275",
+     "1973",
+     "1265",
+     "1575",
+     "1963",
+     "7273"
+    ],
+    "recientes": [
+     "6293",
+     "6893",
+     "6493",
+     "6290",
+     "6295",
+     "6890",
+     "6297",
+     "6292",
+     "6892",
+     "6895"
+    ],
+    "frios": [
+     "2634",
+     "2644",
+     "2604",
+     "2664",
+     "2144",
+     "2164",
+     "2134",
+     "2104",
+     "2614",
+     "2114"
+    ],
+    "mayor_anterior": [
+     "3877",
+     "7783",
+     "3778",
+     "3787",
+     "7378",
+     "7387",
+     "7738",
+     "7837",
+     "7873",
+     "8377"
+    ],
+    "azar": [
+     "3964",
+     "2550",
+     "4560",
+     "4023",
+     "7499",
+     "6201",
+     "4106",
+     "7761",
+     "4326",
+     "1669"
+    ]
+   },
+   "q_posiciones": [
+    [
+     0.09903,
+     0.10169,
+     0.09795,
+     0.09962,
+     0.10007,
+     0.09957,
+     0.10121,
+     0.10064,
+     0.10046,
+     0.09977
+    ],
+    [
+     0.09995,
+     0.09878,
+     0.09949,
+     0.09882,
+     0.10071,
+     0.10106,
+     0.09902,
+     0.10119,
+     0.10058,
+     0.1004
+    ],
+    [
+     0.09958,
+     0.09902,
+     0.09956,
+     0.09916,
+     0.09987,
+     0.10006,
+     0.09993,
+     0.10076,
+     0.10088,
+     0.10118
+    ],
+    [
+     0.0996,
+     0.10082,
+     0.1001,
+     0.10013,
+     0.09964,
+     0.09967,
+     0.10036,
+     0.09967,
+     0.09992,
+     0.10009
+    ]
+   ],
+   "listas_series": {
+    "series_combinador": [
+     "032",
+     "113",
+     "262",
+     "080",
+     "139",
+     "157",
+     "172",
+     "274",
+     "279",
+     "299"
+    ],
+    "series_azar": [
+     "049",
+     "104",
+     "109",
+     "119",
+     "131",
+     "143",
+     "178",
+     "260",
+     "273",
+     "309"
+    ]
+   },
+   "series_en_juego": 330,
+   "series_posibles": 329,
+   "franja_serie": {
+    "desde": "132",
+    "hasta": "164",
+    "prob": 0.1003,
+    "azar": 0.1003
+   },
+   "loteria": "Cruz Roja",
+   "slug": "loteria-de-la-cruz-roja",
+   "fecha": "2026-12-15",
+   "tipo": "seco",
+   "top_numeros": [
+    "1791",
+    "1591",
+    "1781",
+    "1771",
+    "1581",
+    "1796",
+    "6791",
+    "1491",
+    "1571",
+    "1596"
+   ],
+   "prob_top_numeros": [
+    0.000105,
+    0.0001048,
+    0.0001047,
+    0.0001045,
+    0.0001045,
+    0.0001045,
+    0.0001045,
+    0.0001045,
+    0.0001044,
+    0.0001044
+   ],
+   "ultima_cifra": [
+    {
+     "cifra": 1,
+     "prob": 0.1008
+    },
+    {
+     "cifra": 6,
+     "prob": 0.1004
+    },
+    {
+     "cifra": 3,
+     "prob": 0.1001
+    }
+   ],
+   "terminaciones": [
+    {
+     "t2": "59",
+     "prob": 0.0101
+    },
+    {
+     "t2": "96",
+     "prob": 0.01
+    },
+    {
+     "t2": "63",
+     "prob": 0.01
+    },
+    {
+     "t2": "99",
+     "prob": 0.01
+    },
+    {
+     "t2": "13",
+     "prob": 0.01
+    }
+   ],
+   "reglas_usadas": {
+    "d1": [
+     {
+      "regla": "azar",
+      "peso": 0.801
+     },
+     {
+      "regla": "seco|todas|d1|caliente",
+      "peso": 0.062
+     },
+     {
+      "regla": "seco|loteria-de-la-cruz-roja|d1|caliente",
+      "peso": 0.059
+     }
+    ],
+    "d2": [
+     {
+      "regla": "azar",
+      "peso": 0.825
+     },
+     {
+      "regla": "seco|todas|d2|reciente",
+      "peso": 0.095
+     },
+     {
+      "regla": "seco|todas|d2|caliente",
+      "peso": 0.069
+     }
+    ],
+    "d3": [
+     {
+      "regla": "azar",
+      "peso": 0.824
+     },
+     {
+      "regla": "seco|todas|d3|caliente",
+      "peso": 0.058
+     },
+     {
+      "regla": "seco|loteria-de-la-cruz-roja|d3|reciente",
+      "peso": 0.049
+     }
+    ],
+    "d4": [
+     {
+      "regla": "azar",
+      "peso": 0.894
+     },
+     {
+      "regla": "seco|todas|d4|reciente",
+      "peso": 0.042
+     },
+     {
+      "regla": "seco|todas|d4|caliente",
+      "peso": 0.033
+     }
+    ],
+    "t2": [
+     {
+      "regla": "azar",
+      "peso": 0.964
+     },
+     {
+      "regla": "seco|loteria-de-la-cruz-roja|t2|reciente",
+      "peso": 0.02
+     },
+     {
+      "regla": "seco|todas|t2|reciente",
+      "peso": 0.013
+     }
+    ]
+   },
+   "billete": {
+    "numero": "1791",
+    "serie": "032",
+    "series_en_juego": 330
+   }
+  },
+  {
+   "loteria": "Cruz Roja",
+   "slug": "loteria-de-la-cruz-roja",
+   "fecha": "2026-12-15",
+   "tipo": "mayor",
+   "top_numeros": [
+    "8608",
+    "0608",
+    "8508",
+    "0508",
+    "8638"
+   ],
+   "prob_top_numeros": [
+    0.0001214,
+    0.0001211,
+    0.0001208,
+    0.0001205,
+    0.00012
+   ],
+   "ultima_cifra": [
+    {
+     "cifra": 8,
+     "prob": 0.1046
+    },
+    {
+     "cifra": 4,
+     "prob": 0.1029
+    },
+    {
+     "cifra": 1,
+     "prob": 0.1028
+    }
+   ],
+   "terminaciones": [
+    {
+     "t2": "51",
+     "prob": 0.0104
+    },
+    {
+     "t2": "72",
+     "prob": 0.0104
+    },
+    {
+     "t2": "56",
+     "prob": 0.0103
+    },
+    {
+     "t2": "98",
+     "prob": 0.0103
+    },
+    {
+     "t2": "34",
+     "prob": 0.0103
+    }
+   ],
+   "reglas_usadas": {
+    "d1": [
+     {
+      "regla": "mayor|todas|d1|reciente",
+      "peso": 0.681
+     },
+     {
+      "regla": "azar",
+      "peso": 0.204
+     },
+     {
+      "regla": "mayor|todas|d1|caliente",
+      "peso": 0.053
+     }
+    ],
+    "d2": [
+     {
+      "regla": "azar",
+      "peso": 0.667
+     },
+     {
+      "regla": "mayor|loteria-de-la-cruz-roja|d2|caliente",
+      "peso": 0.149
+     },
+     {
+      "regla": "mayor|todas|d2|caliente",
+      "peso": 0.083
+     }
+    ],
+    "d3": [
+     {
+      "regla": "azar",
+      "peso": 0.599
+     },
+     {
+      "regla": "mayor|todas|d3|caliente",
+      "peso": 0.185
+     },
+     {
+      "regla": "mayor|loteria-de-la-cruz-roja|d3|caliente",
+      "peso": 0.08
+     }
+    ],
+    "d4": [
+     {
+      "regla": "azar",
+      "peso": 0.577
+     },
+     {
+      "regla": "mayor|todas|d4|markov",
+      "peso": 0.131
+     },
+     {
+      "regla": "mayor|todas|d4|reciente",
+      "peso": 0.093
+     }
+    ],
+    "t2": [
+     {
+      "regla": "azar",
+      "peso": 0.738
+     },
+     {
+      "regla": "mayor|todas|t2|caliente",
+      "peso": 0.091
+     },
+     {
+      "regla": "mayor|loteria-de-la-cruz-roja|t2|reciente",
+      "peso": 0.067
+     }
+    ]
+   }
+  },
+  {
+   "listas": {
+    "combinador": [
+     "4541",
+     "9541",
+     "4571",
+     "9571",
+     "4841",
+     "4741",
+     "9841",
+     "4549",
+     "9741",
+     "9549"
+    ],
+    "calientes": [
+     "7548",
+     "7648",
+     "7948",
+     "7448",
+     "7578",
+     "6548",
+     "4548",
+     "7048",
+     "7148",
+     "5548"
+    ],
+    "recientes": [
+     "9571",
+     "7571",
+     "9578",
+     "9573",
+     "7579",
+     "7578",
+     "7573",
+     "9579",
+     "0571",
+     "6571"
+    ],
+    "frios": [
+     "3024",
+     "3094",
+     "3994",
+     "3924",
+     "3092",
+     "3022",
+     "3324",
+     "3224",
+     "3294",
+     "3394"
+    ],
+    "mayor_anterior": [
+     "2171",
+     "1712",
+     "1127",
+     "1172",
+     "1217",
+     "1271",
+     "1721",
+     "2117",
+     "2711",
+     "7112"
+    ],
+    "azar": [
+     "2269",
+     "2125",
+     "0668",
+     "3238",
+     "7512",
+     "3932",
+     "3689",
+     "1571",
+     "0994",
+     "4196"
+    ]
+   },
+   "q_posiciones": [
+    [
+     0.09979,
+     0.10007,
+     0.09878,
+     0.09851,
+     0.10145,
+     0.09909,
+     0.10056,
+     0.10073,
+     0.09962,
+     0.10139
+    ],
+    [
+     0.09961,
+     0.09956,
+     0.09967,
+     0.09945,
+     0.10003,
+     0.10108,
+     0.09967,
+     0.10047,
+     0.10053,
+     0.09993
+    ],
+    [
+     0.10038,
+     0.09925,
+     0.09889,
+     0.10001,
+     0.10172,
+     0.09978,
+     0.09892,
+     0.10156,
+     0.10009,
+     0.09941
+    ],
+    [
+     0.10039,
+     0.10137,
+     0.09987,
+     0.09924,
+     0.09955,
+     0.09918,
+     0.09946,
+     0.10005,
+     0.10014,
+     0.10076
+    ]
+   ],
+   "listas_series": {
+    "series_combinador": [
+     "158",
+     "096",
+     "107",
+     "085",
+     "167",
+     "078",
+     "164",
+     "014",
+     "165",
+     "071"
+    ],
+    "series_azar": [
+     "020",
+     "065",
+     "068",
+     "124",
+     "126",
+     "132",
+     "142",
+     "157",
+     "176",
+     "179"
+    ]
+   },
+   "series_en_juego": 180,
+   "series_posibles": 179,
+   "franja_serie": {
+    "desde": "162",
+    "hasta": "179",
+    "prob": 0.117,
+    "azar": 0.1006
+   },
+   "loteria": "Huila",
+   "slug": "loteria-del-huila",
+   "fecha": "2026-12-15",
+   "tipo": "seco",
+   "top_numeros": [
+    "4541",
+    "9541",
+    "4571",
+    "9571",
+    "4841",
+    "4741",
+    "9841",
+    "4549",
+    "9741",
+    "9549"
+   ],
+   "prob_top_numeros": [
+    0.0001057,
+    0.0001057,
+    0.0001056,
+    0.0001055,
+    0.0001052,
+    0.0001051,
+    0.0001051,
+    0.0001051,
+    0.000105,
+    0.000105
+   ],
+   "ultima_cifra": [
+    {
+     "cifra": 1,
+     "prob": 0.1014
+    },
+    {
+     "cifra": 9,
+     "prob": 0.1008
+    },
+    {
+     "cifra": 0,
+     "prob": 0.1004
+    }
+   ],
+   "terminaciones": [
+    {
+     "t2": "48",
+     "prob": 0.011
+    },
+    {
+     "t2": "72",
+     "prob": 0.0107
+    },
+    {
+     "t2": "55",
+     "prob": 0.0107
+    },
+    {
+     "t2": "74",
+     "prob": 0.0106
+    },
+    {
+     "t2": "17",
+     "prob": 0.0106
+    }
+   ],
+   "reglas_usadas": {
+    "d1": [
+     {
+      "regla": "azar",
+      "peso": 0.781
+     },
+     {
+      "regla": "seco|todas|d1|reciente",
+      "peso": 0.082
+     },
+     {
+      "regla": "seco|loteria-del-huila|d1|reciente",
+      "peso": 0.072
+     }
+    ],
+    "d2": [
+     {
+      "regla": "azar",
+      "peso": 0.899
+     },
+     {
+      "regla": "seco|todas|d2|caliente",
+      "peso": 0.037
+     },
+     {
+      "regla": "seco|loteria-del-huila|d2|reciente",
+      "peso": 0.034
+     }
+    ],
+    "d3": [
+     {
+      "regla": "azar",
+      "peso": 0.787
+     },
+     {
+      "regla": "seco|todas|d3|caliente",
+      "peso": 0.109
+     },
+     {
+      "regla": "seco|loteria-del-huila|d3|reciente",
+      "peso": 0.043
+     }
+    ],
+    "d4": [
+     {
+      "regla": "azar",
+      "peso": 0.617
+     },
+     {
+      "regla": "seco|todas|d4|markov",
+      "peso": 0.131
+     },
+     {
+      "regla": "seco|todas|d4|caliente",
+      "peso": 0.09
+     }
+    ],
+    "t2": [
+     {
+      "regla": "azar",
+      "peso": 0.647
+     },
+     {
+      "regla": "seco|loteria-del-huila|t2|caliente",
+      "peso": 0.263
+     },
+     {
+      "regla": "seco|loteria-del-huila|t2|reciente",
+      "peso": 0.074
+     }
+    ]
+   },
+   "billete": {
+    "numero": "4541",
+    "serie": "158",
+    "series_en_juego": 180
+   }
+  },
+  {
+   "loteria": "Huila",
+   "slug": "loteria-del-huila",
+   "fecha": "2026-12-15",
+   "tipo": "mayor",
+   "top_numeros": [
+    "8808",
+    "8801",
+    "8806",
+    "8878",
+    "8871"
+   ],
+   "prob_top_numeros": [
+    0.0001308,
+    0.0001307,
+    0.00013,
+    0.0001299,
+    0.0001298
+   ],
+   "ultima_cifra": [
+    {
+     "cifra": 8,
+     "prob": 0.1056
+    },
+    {
+     "cifra": 1,
+     "prob": 0.1055
+    },
+    {
+     "cifra": 6,
+     "prob": 0.1049
+    }
+   ],
+   "terminaciones": [
+    {
+     "t2": "72",
+     "prob": 0.0103
+    },
+    {
+     "t2": "51",
+     "prob": 0.0103
+    },
+    {
+     "t2": "04",
+     "prob": 0.0102
+    },
+    {
+     "t2": "08",
+     "prob": 0.0102
+    },
+    {
+     "t2": "86",
+     "prob": 0.0102
+    }
+   ],
+   "reglas_usadas": {
+    "d1": [
+     {
+      "regla": "azar",
+      "peso": 0.571
+     },
+     {
+      "regla": "mayor|loteria-del-huila|d1|caliente",
+      "peso": 0.169
+     },
+     {
+      "regla": "mayor|loteria-del-huila|d1|reciente",
+      "peso": 0.151
+     }
+    ],
+    "d2": [
+     {
+      "regla": "azar",
+      "peso": 0.515
+     },
+     {
+      "regla": "mayor|todas|d2|fria",
+      "peso": 0.22
+     },
+     {
+      "regla": "mayor|loteria-del-huila|d2|reciente",
+      "peso": 0.176
+     }
+    ],
+    "d3": [
+     {
+      "regla": "azar",
+      "peso": 0.512
+     },
+     {
+      "regla": "mayor|loteria-del-huila|d3|caliente",
+      "peso": 0.302
+     },
+     {
+      "regla": "mayor|loteria-del-huila|d3|reciente",
+      "peso": 0.089
+     }
+    ],
+    "d4": [
+     {
+      "regla": "azar",
+      "peso": 0.471
+     },
+     {
+      "regla": "mayor|loteria-del-huila|d4|caliente",
+      "peso": 0.14
+     },
+     {
+      "regla": "mayor|loteria-del-huila|d4|reciente",
+      "peso": 0.105
+     }
+    ],
+    "t2": [
+     {
+      "regla": "azar",
+      "peso": 0.718
+     },
+     {
+      "regla": "mayor|loteria-del-huila|t2|caliente",
+      "peso": 0.105
+     },
+     {
+      "regla": "mayor|loteria-del-huila|t2|reciente",
+      "peso": 0.093
      }
     ]
    }
@@ -11258,12 +11276,40 @@
    "numeros_acertados": "",
    "ultima_cifra_predicha": 0,
    "aciertos_ultima_cifra": 5
+  },
+  {
+   "loteria": "Cundinamarca",
+   "slug": "loteria-de-cundinamarca",
+   "fecha": "2026-12-07",
+   "tipo": "mayor",
+   "predicho_el": "2026-11-30T19:13:19-05:00",
+   "premios": 1,
+   "top": 5,
+   "aciertos": 0,
+   "esperado_azar": 0.0005,
+   "numeros_acertados": "",
+   "ultima_cifra_predicha": 1,
+   "aciertos_ultima_cifra": 0
+  },
+  {
+   "loteria": "Tolima",
+   "slug": "loteria-del-tolima",
+   "fecha": "2026-12-07",
+   "tipo": "mayor",
+   "predicho_el": "2026-11-30T19:13:19-05:00",
+   "premios": 1,
+   "top": 5,
+   "aciertos": 0,
+   "esperado_azar": 0.0005,
+   "numeros_acertados": "",
+   "ultima_cifra_predicha": 8,
+   "aciertos_ultima_cifra": 1
   }
  ],
  "registro_resumen": {
-  "sorteos": 192,
+  "sorteos": 194,
   "aciertos": 8,
-  "esperado": 4.281000000000001
+  "esperado": 4.282
  },
  "economia": [
   {
@@ -14193,6 +14239,36 @@
   "loteria-del-valle": 310
  },
  "recientes": [
+  {
+   "slug": "loteria-del-tolima",
+   "loteria": "Tolima",
+   "fecha": "2026-12-07",
+   "mayor": "8268-186",
+   "secos": 0,
+   "independientes": 0,
+   "con_cuantia": 0,
+   "fuentes": [
+    "LoteríaYa"
+   ],
+   "verificar": "https://www.loteriaya.com.co/loteria/loteria-del-tolima/resultado/2026-12-07",
+   "lista": [],
+   "estado": "sin secos"
+  },
+  {
+   "slug": "loteria-de-cundinamarca",
+   "loteria": "Cundinamarca",
+   "fecha": "2026-12-07",
+   "mayor": "6843-019",
+   "secos": 0,
+   "independientes": 0,
+   "con_cuantia": 0,
+   "fuentes": [
+    "LoteríaYa"
+   ],
+   "verificar": "https://www.loteriaya.com.co/loteria/loteria-de-cundinamarca/resultado/2026-12-07",
+   "lista": [],
+   "estado": "sin secos"
+  },
   {
    "slug": "loteria-del-cauca",
    "loteria": "Cauca",
@@ -50231,10 +50307,10 @@
    ],
    "6843": [
     1,
-    1,
-    "2026-10-30",
-    "Santander",
-    "s"
+    2,
+    "2026-12-07",
+    "Cundinamarca",
+    "m"
    ],
    "6844": [
     2,
@@ -56888,10 +56964,10 @@
    ],
    "8268": [
     1,
-    1,
-    "2026-10-30",
-    "Risaralda",
-    "s"
+    2,
+    "2026-12-07",
+    "Tolima",
+    "m"
    ],
    "8269": [
     1,
@@ -65003,7 +65079,7 @@
   "secos_desde": "2026-08-18",
   "mayores_desde": "2024-08-29",
   "total_secos": 9246,
-  "total_mayores": 1486,
+  "total_mayores": 1488,
   "lots": [
    "loteria-de-bogota",
    "loteria-de-boyaca",
@@ -118076,7 +118152,7 @@
   "descarga": {
    "powerball": {
     "estado": "ok",
-    "sorteos": 2034
+    "sorteos": 2035
    },
    "megamillions": {
     "estado": "ok",
@@ -118096,22 +118172,22 @@
     "probabilidad_premio_mayor": 292201338,
     "fuente": "data.ny.gov (Estado de Nueva York)",
     "estado": "ok",
-    "sorteos": 1442,
+    "sorteos": 1443,
     "desde": "2015-10-07",
-    "hasta": "2026-12-05",
-    "sorteos_bonus": 1442,
-    "proximo": "2026-12-07",
+    "hasta": "2026-12-07",
+    "sorteos_bonus": 1443,
+    "proximo": "2026-12-09",
     "uniformidad": {
-     "chi2": 80.24,
+     "chi2": 80.71,
      "gl": 68,
-     "p": 0.147
+     "p": 0.1389
     },
     "uniformidad_bonus": {
-     "chi2": 23.2,
+     "chi2": 23.11,
      "gl": 25,
-     "p": 0.5664
+     "p": 0.5715
     },
-    "esperado_por_bola": 104.5,
+    "esperado_por_bola": 104.6,
     "mas_salidas": [
      {
       "bola": 21,
@@ -118161,7 +118237,7 @@
       "blancas": [
        21,
        28,
-       36,
+       32,
        61,
        64
       ],
@@ -118169,8 +118245,8 @@
      },
      "recientes": {
       "blancas": [
-       4,
-       15,
+       29,
+       42,
        44,
        51,
        58
@@ -118189,50 +118265,61 @@
      },
      "azar": {
       "blancas": [
-       9,
-       26,
-       58,
-       62,
-       68
+       3,
+       14,
+       25,
+       49,
+       54
       ],
-      "bonus": 26
+      "bonus": 16
      }
     },
     "backtest": {
      "calientes": {
-      "sorteos": 1342,
+      "sorteos": 1343,
       "aciertos": 509,
-      "esperado": 486.2,
+      "esperado": 486.6,
       "promedio": 0.379,
-      "p": 0.1346,
+      "p": 0.1385,
       "tres_o_mas": 1
      },
      "frios": {
-      "sorteos": 1342,
+      "sorteos": 1343,
       "aciertos": 477,
-      "esperado": 486.2,
+      "esperado": 486.6,
       "promedio": 0.355,
-      "p": 0.673,
+      "p": 0.6792,
       "tres_o_mas": 3
      },
      "recientes": {
-      "sorteos": 1342,
+      "sorteos": 1343,
       "aciertos": 503,
-      "esperado": 486.2,
+      "esperado": 486.6,
       "promedio": 0.375,
-      "p": 0.2079,
+      "p": 0.213,
       "tres_o_mas": 1
      },
      "azar": {
-      "sorteos": 1342,
+      "sorteos": 1343,
       "aciertos": 497,
-      "esperado": 486.2,
+      "esperado": 486.6,
       "promedio": 0.37,
-      "p": 0.3006,
+      "p": 0.3068,
       "tres_o_mas": 1
      }
     },
     "ultimos": [
+     {
+      "fecha": "2026-12-07",
+      "blancas": [
+       3,
+       6,
+       19,
+       60,
+       69
+      ],
+      "bonus": 19
+     },
      {
       "fecha": "2026-12-05",
       "blancas": [
@@ -118276,17 +118363,6 @@
        67
       ],
       "bonus": 2
-     },
-     {
-      "fecha": "2026-11-25",
-      "blancas": [
-       23,
-       43,
-       57,
-       58,
-       68
-      ],
-      "bonus": 12
      }
     ],
     "veredicto": {
@@ -118534,8 +118610,8 @@
     "id": "H2",
     "enunciado": "Los premios mayores de loterías que juegan el mismo día comparten la última cifra más del 10 %.",
     "regla": "Binomial unilateral con las primeras 300 parejas; se sostiene si p < 0,01 y la proporción > 11 %.",
-    "progreso": "79 de 300 parejas",
-    "resultado": "6/79 = 7,6 %, p = 0,81",
+    "progreso": "80 de 300 parejas",
+    "resultado": "6/80 = 7,5 %, p = 0,82",
     "completa": false,
     "veredicto": "en curso"
    },

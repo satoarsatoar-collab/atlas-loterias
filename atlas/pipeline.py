@@ -161,7 +161,13 @@ def _p_poisson(k: int, mu: float) -> float:
     """P(X >= k) para X ~ Poisson(mu): qué tan raro sería por azar tener k aciertos o más."""
     if k <= 0:
         return 1.0
-    return float(max(0.0, 1.0 - sum(math.exp(-mu) * mu ** i / math.factorial(i) for i in range(k))))
+    if mu <= 0:
+        return 0.0
+    # suma en escala logarítmica: con cientos de aciertos, mu ** i desborda los números de coma flotante
+    logs = [-mu + i * math.log(mu) - math.lgamma(i + 1) for i in range(k)]
+    m = max(logs)
+    cdf = math.exp(m) * sum(math.exp(x - m) for x in logs)
+    return float(min(1.0, max(0.0, 1.0 - cdf)))
 
 
 def _aciertos_registrados(met_reg: pd.DataFrame, secos: pd.DataFrame, mayores: pd.DataFrame) -> dict:

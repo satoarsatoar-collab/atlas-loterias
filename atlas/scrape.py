@@ -124,7 +124,7 @@ def descargar(store: pd.DataFrame, hoy: dt.date | None = None, max_paginas: int 
         objetivo = []
         for f in fechas:
             d = dt.date.fromisoformat(f)
-            ventana = [(d + dt.timedelta(days=j)).isoformat() for j in range(4)]
+            ventana = [(d + dt.timedelta(days=j)).isoformat() for j in (0, 1, 2, 3, -1)]   # festivos: antes o después
             hit = [x for x in ventana if x in reales]
             objetivo += hit[:1] if hit else ([] if reales else [f])   # sin lista: probar el día de juego
         for f in objetivo:

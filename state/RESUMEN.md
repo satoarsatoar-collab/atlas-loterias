@@ -1,6 +1,6 @@
 # ATLAS · Hay patrones en observación, ninguno validado
 
-_Actualizado mié 23 dic 2026 07:21 (Colombia) · último sorteo con datos: mar 22 dic 2026_
+_Actualizado mié 23 dic 2026 13:03 (Colombia) · último sorteo con datos: mar 22 dic 2026_
 
 > **En observación.** Algún patrón superó E = 20 en datos nuevos. Con más de mil patrones vigilados esto ocurre por azar con frecuencia; solo cuenta si pasa la corrección e-BH.
 
@@ -286,7 +286,7 @@ Jugada calientes: 3 10 17 31 42 + 12
 
 ## Datos
 
-- Descarga automática: ok · sorteos nuevos: 3
+- Descarga automática: ok · sorteos nuevos: 1
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
 

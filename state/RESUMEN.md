@@ -1,31 +1,31 @@
 # ATLAS · Hay patrones en observación, ninguno validado
 
-_Actualizado jue 24 dic 2026 07:31 (Colombia) · último sorteo con datos: mié 23 dic 2026_
+_Actualizado jue 24 dic 2026 12:52 (Colombia) · último sorteo con datos: mié 23 dic 2026_
 
 > **En observación.** Algún patrón superó E = 20 en datos nuevos. Con más de mil patrones vigilados esto ocurre por azar con frecuencia; solo cuenta si pasa la corrección e-BH.
 
 | Indicador | Valor |
 |---|---|
-| Premios guardados | 10.588 secos independientes · 1.521 mayores |
-| Seguimiento en datos nuevos | 68 días · 5.877 premios |
+| Premios guardados | 10.712 secos independientes · 1.521 mayores |
+| Seguimiento en datos nuevos | 68 días · 6.001 premios |
 | Patrones vigilados | 1.463 (validar uno exige E ≥ 14.620) |
-| Combinador principal | E = 1,45 (datos nuevos; se valida con E ≥ 20) |
-| Validados / en observación | 0 / 3 |
+| Combinador principal | E = 1,34 (datos nuevos; se valida con E ≥ 20) |
+| Validados / en observación | 0 / 2 |
 
 ## Patrones con más evidencia
 
 | Patrón | Estado | E nuevos | E historial |
 |---|---|---|---|
 | Suma de las cifras de los secos (Cauca): lo que más ha salido en todo el historial seguirá saliendo más | en observación | 116 | 110 |
-| Última cifra de los secos (Meta): la última cifra depende de la última cifra del premio mayor anterior | en observación | 79 | 33 |
-| 2.ª cifra de los secos (Meta): lo que más ha salido en todo el historial seguirá saliendo más | en observación | 22 | 16 |
-| Cuántas cifras pares de los secos (Meta): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 18 | 41 |
+| Última cifra de los secos (Meta): la última cifra depende de la última cifra del premio mayor anterior | en observación | 62 | 26 |
+| 1.ª cifra de los secos (Valle): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 18 | 0,76 |
 | Dos últimas cifras de los secos (Huila): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 18 | 8,69 |
-| Suma de las cifras de los secos (Meta): lo que más ha salido en las últimas semanas seguirá saliendo más | sin evidencia | 18 | 56 |
 | Combinador: suma de las cifras de los secos de Cauca, mezclando todas las reglas según cómo les ha ido en esa lotería (el azar pesa la mitad al comienzo) | sin evidencia | 15 | 10 |
-| 3.ª cifra de los secos (Manizales): lo que menos ha salido últimamente 'está por salir' | sin evidencia | 11 | < 0,01 |
-| Combinador: número completo de los secos de Meta, mezclando todas las reglas según cómo les ha ido en esa lotería (el azar pesa la mitad al comienzo) | sin evidencia | 9,32 | 1,89 |
+| Cuántas cifras pares de los secos (Meta): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 15 | 33 |
+| Franja de la serie (décimos del rango) de los secos (Valle): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 8,66 | 0,55 |
+| Suma de las cifras de los secos (Meta): lo que más ha salido en las últimas semanas seguirá saliendo más | sin evidencia | 8,50 | 27 |
 | Estructura (par, trío…) de los premios mayores (todas las loterías): lo que menos ha salido últimamente 'está por salir' | sin evidencia | 8,17 | < 0,01 |
+| Franja de la serie (décimos del rango) de los secos (Quindío): lo que más ha salido en las últimas semanas seguirá saliendo más | sin evidencia | 7,35 | 5,99 |
 
 ## Números posibles
 
@@ -33,156 +33,156 @@ _Actualizado jue 24 dic 2026 07:31 (Colombia) · último sorteo con datos: mié 
 
 | Método | Aciertos historial | Esperados por azar | Datos nuevos | Guardadas |
 |---|---|---|---|---|
-| Combinador ATLAS | 4 | 4,8 | 6 de 5,7 | 11 de 5,2 |
-| Calientes | 0 | 4,8 | 8 de 5,7 | 6 de 5,2 |
-| Recientes | 2 | 4,8 | 5 de 5,7 | 4 de 5,2 |
-| Fríos | 3 | 4,8 | 2 de 5,7 | 3 de 5,2 |
-| Del mayor anterior | 4 | 4,6 | 3 de 5,6 | 6 de 5,1 |
-| Al azar (control) | 2 | 4,8 | 1 de 5,7 | 1 de 5,2 |
-| Series · combinador | 157 | 155,8 | 203 de 187,9 | 169 de 169,9 |
-| Series · al azar (control) | 159 | 155,8 | 179 de 187,9 | 166 de 169,9 |
+| Combinador ATLAS | 4 | 4,8 | 6 de 5,9 | 11 de 5,3 |
+| Calientes | 3 | 4,8 | 8 de 5,9 | 6 de 5,3 |
+| Recientes | 4 | 4,8 | 6 de 5,9 | 4 de 5,3 |
+| Fríos | 5 | 4,8 | 3 de 5,9 | 4 de 5,3 |
+| Del mayor anterior | 4 | 4,6 | 3 de 5,7 | 6 de 5,2 |
+| Al azar (control) | 2 | 4,8 | 1 de 5,9 | 1 de 5,3 |
+| Series · combinador | 157 | 155,8 | 209 de 193,0 | 175 de 175,0 |
+| Series · al azar (control) | 159 | 155,8 | 182 de 193,0 | 169 de 175,0 |
 
 **Bogotá · jue 24 dic**
 
-- Combinador ATLAS: `0882 1882 3882 2882 0842 7882 4882 1842 0892 3842`
+- Combinador ATLAS: `0882 1882 3882 2882 4882 7882 0842 1842 3842 8882`
 - Calientes: `2851 2850 1851 2351 2858 1850 2881 0851 2350 1351`
-- Recientes: `0890 0898 1890 1898 0820 0848 0828 0840 3890 3898`
-- Fríos: `9404 9454 9434 9464 9409 9405 9402 9459 9469 9439`
+- Recientes: `0898 0890 1898 1890 0820 0828 0840 0848 3898 3890`
+- Fríos: `9404 9434 9409 9454 9464 9402 9405 9439 9469 9459`
 - Del mayor anterior: `0467 7640 0476 0647 0674 0746 0764 4067 4076 4607`
 - Al azar (control): `2029 3213 5768 5344 0981 8380 8527 3712 1299 8082`
 
 **Quindío · jue 24 dic**
 
-- Combinador ATLAS: `3083 3080 3087 3082 3483 3480 3088 3086 3085 3081`
-- Calientes: `3283 3282 3253 3233 3281 3285 3293 3213 3280 3289`
-- Recientes: `3033 3433 3483 3083 3081 3031 3481 3431 3453 3053`
-- Fríos: `8995 5995 8925 5925 1995 8695 5695 5295 8295 8625`
+- Combinador ATLAS: `3083 3080 3087 3483 3480 3082 3088 3086 3081 3084`
+- Calientes: `3283 3282 3233 3253 3281 3285 3213 3293 3280 3289`
+- Recientes: `3033 3483 3433 3083 3481 3431 3081 3031 3453 3053`
+- Fríos: `8995 5995 5925 8925 1995 5295 5695 8695 8295 1295`
 - Del mayor anterior: `9795 5979 5799 5997 7599 7959 7995 9579 9597 9759`
 - Al azar (control): `0968 9137 1919 2690 7880 5479 8604 8176 2547 1164`
 
 **Boyacá · sáb 26 dic**
 
-- Combinador ATLAS: `9881 1881 3881 0881 9811 1811 5881 9581 3811 9886`
-- Calientes: `1846 1896 3896 3846 9896 9846 0896 0846 5896 5846`
-- Recientes: `9059 9054 9219 9211 9214 9259 9254 9251 9011 9014`
-- Fríos: `7370 7373 7376 4370 7377 7770 7773 4373 7372 7670`
+- Combinador ATLAS: `9881 1881 3881 0881 5881 9581 9886 9811 1581 1886`
+- Calientes: `1896 3896 3846 1846 9846 9896 5846 0846 0896 5896`
+- Recientes: `9011 9014 9019 9051 9054 9214 9251 9059 9211 9219`
+- Fríos: `7370 7373 7376 7377 4370 7770 4373 7773 7372 7670`
 - Del mayor anterior: `4406 6044 0446 0464 0644 4046 4064 4460 4604 4640`
 - Al azar (control): `0890 1307 4649 8608 8317 2582 1972 7819 3001 1148`
 
 **Medellín · sáb 26 dic**
 
-- Combinador ATLAS: `7850 7550 4850 7250 6850 9850 4550 2850 3850 0850`
-- Calientes: `8252 8258 8852 8952 8858 8242 8352 8552 8152 8292`
-- Recientes: `4050 6050 4850 6850 7050 7850 9050 6150 4650 6650`
-- Fríos: `8716 8316 3416 8416 3316 3716 0316 3916 8916 0416`
+- Combinador ATLAS: `7850 4850 7550 9850 6850 7250 7880 4550 4250 3850`
+- Calientes: `8252 8258 8852 8952 8858 8242 8552 8352 8152 8292`
+- Recientes: `6050 4050 6850 4850 7050 7850 4550 1050 9050 6150`
+- Fríos: `8716 3316 3716 8416 3416 8316 0316 8916 0416 0716`
 - Del mayor anterior: `2116 6112 1126 1162 1216 1261 1612 1621 2161 2611`
 - Al azar (control): `6520 1056 2722 8869 9492 1535 9186 1814 2515 5049`
 
 **Risaralda · sáb 26 dic**
 
-- Combinador ATLAS: `4887 4881 4886 4888 4587 4287 4387 4847 4581 4787`
+- Combinador ATLAS: `4887 4881 4886 4888 4587 4287 4387 4581 4847 4281`
 - Calientes: `4847 4887 4842 4882 4547 4845 4827 4587 4542 4885`
-- Recientes: `6822 5822 6826 6823 5823 5826 6882 6842 0822 8822`
-- Fríos: `3430 3460 3930 1430 4430 3410 3130 3030 2430 1930`
+- Recientes: `6822 5822 6826 6823 5823 5826 6842 6882 8822 0822`
+- Fríos: `3430 3460 3930 4430 1430 3410 3130 3030 2430 3960`
 - Del mayor anterior: `0790 0970 0079 0097 0709 0907 7009 7090 7900 9007`
 - Al azar (control): `8051 2390 6130 6673 2668 8665 8275 9060 7122 7226`
 
 **Santander · sáb 26 dic**
 
-- Combinador ATLAS: `4886 4888 4846 4836 4816 4856 4876 4586 4896 4826`
+- Combinador ATLAS: `4886 4846 4816 4586 4856 4888 4836 4286 4876 4896`
 - Calientes: `4396 0396 4496 4346 0496 0346 4446 4306 4386 4398`
 - Recientes: `4892 7892 4292 0892 9892 4898 7292 4842 1892 7898`
-- Fríos: `5651 5681 5751 5781 5551 5621 5657 2651 2751 5671`
+- Fríos: `5651 5681 5751 5781 5621 5551 5657 2651 5671 2751`
 - Del mayor anterior: `0204 4020 0024 0042 0240 0402 0420 2004 2040 2400`
 - Al azar (control): `7365 1600 4729 9222 3388 7667 1698 2206 8481 3327`
 
 **Cauca · sáb 26 dic**
 
-- Combinador ATLAS: `7982 7282 7981 7980 7281 7782 7280 7781 7882 7780`
-- Calientes: `6952 6972 7952 1952 6992 6922 1972 7972 6953 6954`
-- Recientes: `6984 6994 6974 6794 6784 6774 6996 6989 6976 6979`
-- Fríos: `9613 9113 2613 9413 9813 9513 2113 2413 2513 2813`
+- Combinador ATLAS: `7982 7981 7980 7282 7281 7280 7882 7782 4982 7881`
+- Calientes: `6952 6972 1952 7952 6992 7972 6922 1972 6953 6954`
+- Recientes: `6984 6994 6974 6784 6774 6794 6999 6986 6989 6996`
+- Fríos: `9613 9113 2613 9513 9413 9813 2113 2513 2813 2413`
 - Del mayor anterior: `1797 7971 1779 1977 7179 7197 7719 7791 7917 9177`
 - Al azar (control): `2721 6081 5695 8525 2915 8714 9738 8141 1451 7981`
 
 **Cundinamarca · lun 28 dic**
 
-- Combinador ATLAS: `7872 7852 7832 4872 4852 7572 7552 4832 7532 3872`
-- Calientes: `2739 2737 2437 2439 2734 8737 8739 2434 8439 8437`
-- Recientes: `5477 5457 5474 2477 5437 5777 5577 5977 5454 2457`
-- Fríos: `1308 1306 1300 1208 8308 1309 1206 1608 8306 1388`
+- Combinador ATLAS: `7852 7872 4852 7832 4872 4832 9852 7552 9872 7572`
+- Calientes: `2737 2739 2437 2439 2734 8739 8737 2434 8437 8439`
+- Recientes: `5477 5457 5474 2477 5437 5977 5577 5777 5454 2457`
+- Fríos: `1308 1306 1300 1208 8308 1309 1206 8306 1608 1368`
 - Del mayor anterior: `6222 2226 2262 2622`
 - Al azar (control): `9247 9288 4967 4788 0856 7152 1503 2345 7237 5721`
 
 **Tolima · lun 28 dic**
 
-- Combinador ATLAS: `9739 2739 4739 7739 8739 9731 2731 9730 2730 4731`
-- Calientes: `9238 9230 9239 8238 9208 8239 8230 9738 9231 9200`
-- Recientes: `2730 2738 2733 2333 2330 2338 2736 8738 8730 8733`
-- Fríos: `0164 1164 1154 1144 0144 0154 0169 0161 1169 1165`
+- Combinador ATLAS: `9739 4739 2739 8739 9730 7739 9731 9789 4730 4731`
+- Calientes: `9238 9230 9239 8238 9208 8230 8239 9738 9231 9209`
+- Recientes: `2730 2733 2738 2330 2333 2338 2736 8733 8738 8730`
+- Fríos: `1164 0164 1154 1144 0144 0154 1169 1161 0161 1165`
 - Del mayor anterior: `6729 9276 2679 2697 2769 2796 2967 2976 6279 6297`
 - Al azar (control): `7836 2376 4674 5871 7718 5957 1799 8307 4074 5845`
 
 **Cruz Roja · mar 29 dic**
 
-- Combinador ATLAS: `7553 7583 7523 7593 7853 7883 7823 7893 7550 7513`
+- Combinador ATLAS: `7583 7883 7553 7853 7523 7593 7823 7893 7580 7513`
 - Calientes: `7575 7275 7573 7565 7273 7265 7563 1575 7263 7525`
-- Recientes: `2797 2757 2557 2550 2750 2597 2790 2590 2727 2527`
-- Fríos: `9972 9902 9962 9942 9982 9662 9672 9802 9862 9602`
+- Recientes: `2550 2590 2597 2720 2517 2520 2510 2557 2757 2797`
+- Fríos: `9962 9972 9902 9942 9982 9602 9872 9642 9802 9862`
 - Del mayor anterior: `8843 3488 3848 3884 4388 4838 4883 8348 8384 8438`
 - Al azar (control): `5973 3674 1136 3264 5344 0629 1062 7977 8521 0396`
 
 **Huila · mar 29 dic**
 
-- Combinador ATLAS: `4148 4178 4448 4138 4478 7148 7178 4438 7448 7138`
-- Calientes: `7448 7148 7648 7548 7178 7478 4148 4448 7948 7048`
-- Recientes: `4133 4118 4113 4138 7138 7133 0138 0133 7118 0118`
-- Fríos: `8750 8751 8756 8550 8551 8556 8757 8759 5751 5750`
+- Combinador ATLAS: `4148 4448 4848 4188 4488 4178 4478 4888 4138 4438`
+- Calientes: `7148 7448 7648 7548 7178 7478 4448 4148 7948 7848`
+- Recientes: `4113 4118 4133 4138 7113 0118 0113 0138 0133 7118`
+- Fríos: `8756 8750 8751 8551 8550 8556 5750 5756 8757 8759`
 - Del mayor anterior: `9176 6719 1679 1697 1769 1796 1967 1976 6179 6197`
 - Al azar (control): `6867 9054 2931 1015 2089 8792 9152 2777 8866 6969`
 
 **Manizales · mié 30 dic**
 
-- Combinador ATLAS: `7582 7532 7572 7542 7592 7552 7522 7512 7502 7562`
-- Calientes: `5732 5734 5772 5702 5782 5774 5784 5704 5722 5724`
-- Recientes: `7529 0529 7522 7524 7629 0524 0522 2529 8529 7523`
-- Fríos: `6398 6397 6347 6348 6898 6897 6848 6847 6395 6345`
+- Combinador ATLAS: `7880 7830 7840 7580 7890 7870 7850 7820 7810 7530`
+- Calientes: `5784 5734 5724 5774 5794 5732 5782 5780 5722 5720`
+- Recientes: `2529 0529 0229 2229 7529 8529 7229 8229 0629 2629`
+- Fríos: `6345 3345 6347 9345 3347 3145 6145 6346 3305 3346`
 - Del mayor anterior: `7704 4077 0477 0747 0774 4707 4770 7047 7074 7407`
 - Al azar (control): `1497 9669 6278 6454 8326 1888 9426 7338 4702 9701`
 
 **Meta · mié 30 dic**
 
-- Combinador ATLAS: `7387 9387 7307 9307 7337 7377 6387 9337 9377 5387`
-- Calientes: `9331 7331 9333 7333 9311 7311 9313 2331 9431 7313`
-- Recientes: `7100 7180 7300 9100 7380 7101 9180 9300 7170 7500`
-- Fríos: `1742 1792 1743 1793 0792 1747 0742 1797 3742 4742`
+- Combinador ATLAS: `9387 9307 7387 7307 9386 9306 6387 9380 6307 9300`
+- Calientes: `9331 9333 9311 9313 9431 9433 7331 9371 7333 9373`
+- Recientes: `9900 9100 9980 9180 9500 9580 9300 9380 9600 9400`
+- Fríos: `2797 1797 2792 1792 3792 3797 3727 2727 1292 1297`
 - Del mayor anterior: `3509 9053 0359 0395 0539 0593 0935 0953 3059 3095`
 - Al azar (control): `4883 3787 3270 7546 5333 8122 2714 2462 8852 3072`
 
 **Valle · mié 30 dic**
 
-- Combinador ATLAS: `7676 7876 7636 7576 7696 7616 7076 7836 7176 7896`
-- Calientes: `4616 6616 4676 6676 4617 4677 6617 4612 4696 6677`
-- Recientes: `6894 6919 6836 6834 6814 6816 6899 6896 6819 6839`
-- Fríos: `0241 0247 0245 0243 0251 0253 0257 0255 8257 8245`
+- Combinador ATLAS: `3886 3586 3836 3686 3086 3536 3986 3636 3036 3876`
+- Calientes: `4616 4676 4636 4617 3616 6616 4696 4637 4677 3636`
+- Recientes: `3936 3836 3886 3986 3939 3839 3989 3889 3636 3896`
+- Fríos: `0551 0555 0558 8551 8555 0255 0251 0258 8558 0501`
 - Del mayor anterior: `7098 8907 0789 0798 0879 0897 0978 0987 7089 7809`
 - Al azar (control): `8857 5337 9386 4216 6011 8066 2857 8662 4981 1098`
 
 **Bogotá · jue 31 dic**
 
-- Combinador ATLAS: `0882 2882 1882 7882 3882 0832 4882 0852 6882 0892`
+- Combinador ATLAS: `0882 2882 1882 7882 3882 4882 6882 5882 8882 0832`
 - Calientes: `2851 2850 1851 2351 2858 1850 2881 0851 2350 1351`
-- Recientes: `0880 0890 0888 0840 0810 2880 0898 0820 1880 2890`
-- Fríos: `9475 9465 9435 9405 9469 9479 9474 9464 9455 9439`
+- Recientes: `0880 0890 0888 0810 0840 2880 0898 0820 1880 2890`
+- Fríos: `9475 9465 9405 9435 9469 9479 9474 9455 9464 9439`
 - Del mayor anterior: `0467 7640 0476 0647 0674 0746 0764 4067 4076 4607`
 - Al azar (control): `0699 3853 4091 9559 1109 4270 1245 0438 2903 0572`
 
 **Quindío · jue 31 dic**
 
-- Combinador ATLAS: `3080 3087 3083 3082 3088 3084 3085 3050 3086 3030`
-- Calientes: `3283 3282 3253 3233 3281 3285 3293 3213 3280 3289`
-- Recientes: `3033 3073 3053 3013 3873 3853 3833 3032 3050 3030`
-- Fríos: `8225 8725 8925 8625 8525 8795 8621 8226 8726 8729`
+- Combinador ATLAS: `3080 3083 3087 3082 3088 3084 3086 3085 3089 3050`
+- Calientes: `3283 3282 3233 3253 3281 3285 3213 3293 3280 3289`
+- Recientes: `3053 3033 3073 3013 3833 3873 3853 3052 3072 3070`
+- Fríos: `8225 8625 8725 8925 8695 8295 8995 8795 8525 8626`
 - Del mayor anterior: `9795 5979 5799 5997 7599 7959 7995 9579 9597 9759`
 - Al azar (control): `6851 2763 8563 0387 7283 8782 8383 0448 3405 5807`
 
@@ -196,21 +196,22 @@ _Actualizado jue 24 dic 2026 07:31 (Colombia) · último sorteo con datos: mié 
 | Cruz Roja | 001–329 | 645 | 117 (7 veces; normal 6–9) | pareja, como el azar |
 | Cundinamarca | 001–349 | 1121 | 207 (8 veces; normal 8–11) | pareja, como el azar |
 | Huila | 001–179 | 509 | 096 (9 veces; normal 7–10) | pareja, como el azar |
-| Manizales | 001–399 | 916 | 352 (8 veces; normal 7–10) | pareja, como el azar |
+| Manizales | 001–399 | 967 | 352 (8 veces; normal 7–10) | pareja, como el azar |
 | Medellín | 001–499 | 790 | 011 (6 veces; normal 6–8) | pareja, como el azar |
-| Meta | 001–149 | 754 | 128 (12 veces; normal 10–14) | pareja, como el azar |
+| Meta | 001–149 | 795 | 128 (12 veces; normal 11–15) | pareja, como el azar |
 | Quindío | 001–199 | 442 | 124 (7 veces; normal 6–9) | pareja, como el azar |
 | Risaralda | 001–299 | 575 | 006 (7 veces; normal 6–8) | pareja, como el azar |
 | Santander | 001–339 | 1240 | 101 (9 veces; normal 9–12) | pareja, como el azar |
 | Tolima | 001–279 | 416 | 007 (5 veces; normal 5–7) | pareja, como el azar |
-| Valle | 001–309 | 575 | 003 (8 veces; normal 6–8) | pareja, como el azar |
+| Valle | 001–309 | 607 | 003 (8 veces; normal 6–9) | pareja, como el azar |
 
 ## Aciertos de ATLAS (predicciones guardadas antes del sorteo)
 
-30 aciertos frente a 25,7 esperados por azar (probabilidad de tantos o más por suerte: 22 %).
+31 aciertos frente a 26,4 esperados por azar (probabilidad de tantos o más por suerte: 21 %).
 
 | Sorteo | Lotería | Número-serie | Premio | Método |
 |---|---|---|---|---|
+| 23 dic | Valle | 0263-103 | seco | Fríos |
 | 22 dic | Huila | 4448-039 | seco | Calientes, Combinador ATLAS |
 | 16 dic | Meta | 3481-086 | seco | Combinador ATLAS |
 | 12 dic | Boyacá | 9269-368 | seco | Del mayor anterior |
@@ -242,7 +243,7 @@ _Actualizado jue 24 dic 2026 07:31 (Colombia) · último sorteo con datos: mié 
 
 ## Billete ATLAS (número y serie)
 
-118 billetes evaluados · completos: 0 (esperado 0,002) · solo número: 1 · solo serie: 15
+121 billetes evaluados · completos: 0 (esperado 0,002) · solo número: 1 · solo serie: 15
 
 ## Powerball (Estados Unidos)
 
@@ -258,9 +259,9 @@ Jugada calientes: 3 10 17 31 42 + 12
 
 | Fecha | Lotería | Premio mayor | Secos | Estado |
 |---|---|---|---|---|
-| mié 23 dic | Valle | 7098-041 | 0 | sin secos |
-| mié 23 dic | Meta | 3509-037 | 0 | sin secos |
-| mié 23 dic | Manizales | 7704-140 | 0 | sin secos |
+| mié 23 dic | Valle | 7098-041 | 34 | completo |
+| mié 23 dic | Meta | 3509-037 | 43 | completo |
+| mié 23 dic | Manizales | 7704-140 | 60 | completo |
 | mar 22 dic | Huila | 9176-015 | 30 | completo |
 | mar 22 dic | Cruz Roja | 8843-086 | 20 | completo |
 | lun 21 dic | Tolima | 6729-223 | 50 | completo |
@@ -281,6 +282,5 @@ Jugada calientes: 3 10 17 31 42 + 12
 - Descarga automática: ok · sorteos nuevos: 4
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
-- Sorteos sin secos (últimas 4 semanas): Manizales 23 dic, Meta 23 dic, Valle 23 dic
 
 El tablero completo está en `site/index.html` (o en GitHub Pages si lo activó).

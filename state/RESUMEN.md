@@ -1,6 +1,6 @@
 # ATLAS · Hay patrones en observación, ninguno validado
 
-_Actualizado lun 28 dic 2026 09:23 (Colombia) · último sorteo con datos: sáb 26 dic 2026_
+_Actualizado lun 28 dic 2026 16:38 (Colombia) · último sorteo con datos: sáb 26 dic 2026_
 
 > **En observación.** Algún patrón superó E = 20 en datos nuevos. Con más de mil patrones vigilados esto ocurre por azar con frecuencia; solo cuenta si pasa la corrección e-BH.
 

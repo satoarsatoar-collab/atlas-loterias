@@ -1,13 +1,13 @@
 # ATLAS · Hay patrones en observación, ninguno validado
 
-_Actualizado mié 30 dic 2026 13:38 (Colombia) · último sorteo con datos: mar 29 dic 2026_
+_Actualizado jue 31 dic 2026 08:10 (Colombia) · último sorteo con datos: mié 30 dic 2026_
 
 > **En observación.** Algún patrón superó E = 20 en datos nuevos. Con más de mil patrones vigilados esto ocurre por azar con frecuencia; solo cuenta si pasa la corrección e-BH.
 
 | Indicador | Valor |
 |---|---|
-| Premios guardados | 11.127 secos independientes · 1.531 mayores |
-| Seguimiento en datos nuevos | 74 días · 6.426 premios |
+| Premios guardados | 11.127 secos independientes · 1.534 mayores |
+| Seguimiento en datos nuevos | 75 días · 6.429 premios |
 | Patrones vigilados | 1.463 (validar uno exige E ≥ 14.620) |
 | Combinador principal | E = 0,70 (datos nuevos; se valida con E ≥ 20) |
 | Validados / en observación | 0 / 3 |
@@ -22,7 +22,7 @@ _Actualizado mié 30 dic 2026 13:38 (Colombia) · último sorteo con datos: mar 
 | 1.ª cifra de los secos (Valle): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 18 | 0,76 |
 | Cuántas cifras pares de los secos (Meta): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 15 | 33 |
 | Dos últimas cifras de los secos (Huila): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 11 | 5,07 |
-| Estructura (par, trío…) de los premios mayores (todas las loterías): lo que menos ha salido últimamente 'está por salir' | sin evidencia | 9,01 | < 0,01 |
+| Estructura (par, trío…) de los premios mayores (todas las loterías): lo que menos ha salido últimamente 'está por salir' | sin evidencia | 9,79 | < 0,01 |
 | Franja de la serie (décimos del rango) de los secos (Valle): lo que más ha salido en todo el historial seguirá saliendo más | sin evidencia | 8,66 | 0,55 |
 | Suma de las cifras de los secos (Meta): lo que más ha salido en las últimas semanas seguirá saliendo más | sin evidencia | 8,50 | 27 |
 | Franja de la serie (décimos del rango) de los secos (Quindío): lo que más ha salido en las últimas semanas seguirá saliendo más | sin evidencia | 7,35 | 5,99 |
@@ -41,33 +41,6 @@ _Actualizado mié 30 dic 2026 13:38 (Colombia) · último sorteo con datos: mar 
 | Al azar (control) | 2 | 4,8 | 1 de 6,3 | 1 de 5,6 |
 | Series · combinador | 157 | 155,8 | 221 de 205,2 | 185 de 184,1 |
 | Series · al azar (control) | 159 | 155,8 | 192 de 205,2 | 178 de 184,1 |
-
-**Manizales · mié 30 dic**
-
-- Combinador ATLAS: `7580 0580 7530 0530 7590 0590 2580 7550 7540 0550`
-- Calientes: `5784 5724 5734 5774 5794 5722 5720 5780 5730 5732`
-- Recientes: `0529 2529 2229 0229 8529 7529 2629 7229 8229 0629`
-- Fríos: `3345 6345 9345 3347 6347 3145 6145 3305 9347 3346`
-- Del mayor anterior: `7704 4077 0477 0747 0774 4707 4770 7047 7074 7407`
-- Al azar (control): `1497 9669 6278 6454 8326 1888 9426 7338 4702 9701`
-
-**Meta · mié 30 dic**
-
-- Combinador ATLAS: `9307 9387 9306 7307 9386 7387 6307 6387 9300 7306`
-- Calientes: `9331 9333 9311 9313 9431 9433 7331 9371 7333 9373`
-- Recientes: `9100 9900 9180 9980 9500 9580 9300 9380 9400 9600`
-- Fríos: `2792 2797 1797 1792 3797 3792 0792 2722 1292 3722`
-- Del mayor anterior: `3509 9053 0359 0395 0539 0593 0935 0953 3059 3095`
-- Al azar (control): `4883 3787 3270 7546 5333 8122 2714 2462 8852 3072`
-
-**Valle · mié 30 dic**
-
-- Combinador ATLAS: `3836 3536 3886 3586 3636 3036 3936 3136 3686 3086`
-- Calientes: `4616 4636 4676 4617 3616 6616 4696 4637 4677 3676`
-- Recientes: `3936 3836 3986 3886 3939 3839 3889 3989 3636 3996`
-- Fríos: `0558 0555 0551 0255 0251 0258 8558 8551 8555 0505`
-- Del mayor anterior: `7098 8907 0789 0798 0879 0897 0978 0987 7089 7809`
-- Al azar (control): `8857 5337 9386 4216 6011 8066 2857 8662 4981 1098`
 
 **Bogotá · jue 31 dic**
 
@@ -174,16 +147,16 @@ _Actualizado mié 30 dic 2026 13:38 (Colombia) · último sorteo con datos: mar 
 - Calientes: `5784 5724 5734 5774 5794 5722 5720 5780 5730 5732`
 - Recientes: `2519 2514 0519 0514 2524 2529 2511 0524 0529 4514`
 - Fríos: `6347 6747 3347 3747 6447 6767 6647 6147 6387 6707`
-- Del mayor anterior: `7704 4077 0477 0747 0774 4707 4770 7047 7074 7407`
+- Del mayor anterior: `8716 6178 1678 1687 1768 1786 1867 1876 6187 6718`
 - Al azar (control): `6901 0809 9802 9185 9826 1805 3619 8636 9614 9344`
 
 **Meta · mié 6 ene**
 
-- Combinador ATLAS: `9307 6307 7307 5307 9306 9407 4307 8307 9387 0307`
+- Combinador ATLAS: `9306 6306 7306 5306 9406 4306 8306 9386 0306 1306`
 - Calientes: `9331 9333 9311 9313 9431 9433 7331 9371 7333 9373`
 - Recientes: `9400 9900 9600 9100 6400 6900 9401 9480 9901 9904`
 - Fríos: `2232 2235 2292 2295 2237 2297 2212 2222 2215 2225`
-- Del mayor anterior: `3509 9053 0359 0395 0539 0593 0935 0953 3059 3095`
+- Del mayor anterior: `6030 0306 0036 0063 0360 0603 0630 3006 3060 3600`
 - Al azar (control): `7159 8390 3971 9447 4568 3417 1885 0416 7043 5992`
 
 **Valle · mié 6 ene**
@@ -192,8 +165,26 @@ _Actualizado mié 30 dic 2026 13:38 (Colombia) · último sorteo con datos: mar 
 - Calientes: `4616 4636 4676 4617 3616 6616 4696 4637 4677 3676`
 - Recientes: `3989 3986 3939 3936 3889 3886 3839 3836 3996 3999`
 - Fríos: `0105 0108 8108 8105 8158 8155 0158 0155 8555 8558`
-- Del mayor anterior: `7098 8907 0789 0798 0879 0897 0978 0987 7089 7809`
+- Del mayor anterior: `5258 8525 2558 2585 2855 5285 5528 5582 5825 5852`
 - Al azar (control): `7547 2675 4714 1912 4573 5131 8104 3138 1525 4719`
+
+**Bogotá · jue 7 ene**
+
+- Combinador ATLAS: `3580 2580 0580 3530 2530 4580 3550 3590 0530 2550`
+- Calientes: `2851 2858 2850 2351 2358 2350 2854 0851 2853 0850`
+- Recientes: `3189 3186 3188 2189 2188 2186 3389 3388 3386 3182`
+- Fríos: `9931 9971 9961 9901 9934 9431 9231 9031 5931 9974`
+- Del mayor anterior: `5142 2415 1245 1254 1425 1452 1524 1542 2145 2154`
+- Al azar (control): `4627 6297 5559 6539 1911 3032 1866 9160 6595 8568`
+
+**Quindío · jue 7 ene**
+
+- Combinador ATLAS: `3280 3287 3283 3286 3289 3282 3580 3080 3587 3087`
+- Calientes: `3283 3282 3253 3233 3281 3285 3293 3213 3280 3289`
+- Recientes: `3383 3583 3083 3053 3353 3553 3283 3883 3080 3380`
+- Fríos: `8499 8491 8496 8495 8991 8995 8996 8795 8199 8799`
+- Del mayor anterior: `9795 5979 5799 5997 7599 7959 7995 9579 9597 9759`
+- Al azar (control): `0379 5525 6657 7847 5466 6925 2752 5189 2918 0585`
 
 ## Series
 
@@ -257,8 +248,8 @@ _Actualizado mié 30 dic 2026 13:38 (Colombia) · último sorteo con datos: mar 
 
 ## Powerball (Estados Unidos)
 
-1452 sorteos analizados · uniformidad p = 0,146 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
-Jugada calientes: 21 28 36 61 64 + 14
+1453 sorteos analizados · uniformidad p = 0,156 · Compatible con el azar: las bolas salen por igual y ninguna estrategia le gana a escoger a ciegas.
+Jugada calientes: 21 28 32 61 64 + 14
 
 ## Mega Millions (Estados Unidos)
 
@@ -269,6 +260,9 @@ Jugada calientes: 3 10 17 31 42 + 12
 
 | Fecha | Lotería | Premio mayor | Secos | Estado |
 |---|---|---|---|---|
+| mié 30 dic | Valle | 5258-107 | 0 | sin secos |
+| mié 30 dic | Meta | 6030-093 | 0 | sin secos |
+| mié 30 dic | Manizales | 8716-311 | 0 | sin secos |
 | mar 29 dic | Huila | 8312-080 | 30 | completo |
 | mar 29 dic | Cruz Roja | 2951-008 | 20 | completo |
 | lun 28 dic | Tolima | 1015-004 | 41 | completo |
@@ -283,14 +277,12 @@ Jugada calientes: 3 10 17 31 42 + 12
 | mié 23 dic | Valle | 7098-041 | 34 | completo |
 | mié 23 dic | Meta | 3509-037 | 43 | completo |
 | mié 23 dic | Manizales | 7704-140 | 60 | completo |
-| mar 22 dic | Huila | 9176-015 | 30 | completo |
-| mar 22 dic | Cruz Roja | 8843-086 | 20 | completo |
 
 ## Datos
 
-- Descarga automática: ok · sorteos nuevos: 3
+- Descarga automática: ok · sorteos nuevos: 5
 - Última carga manual: 0 archivo(s), 0 filas nuevas, 0 rechazadas
 - Conflictos entre fuentes: 0
-- Sorteos sin secos (últimas 4 semanas): Quindío 24 dic
+- Sorteos sin secos (últimas 4 semanas): Manizales 30 dic, Meta 30 dic, Valle 30 dic, Quindío 24 dic
 
 El tablero completo está en `site/index.html` (o en GitHub Pages si lo activó).
